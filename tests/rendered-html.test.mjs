@@ -23,7 +23,7 @@ test("server-renders the Guess the NBA Player daily game", async () => {
   assert.match(html, /KNOW THE/);
   assert.match(html, /PLAYER/);
   assert.match(html, /GUESSES/);
-  assert.doesNotMatch(html, /codex-preview|react-loading-skeleton/i);
+  assert.doesNotMatch(html, /\b[\w-]+-preview\b|react-loading-skeleton/i);
 });
 
 test("uses six athlete clues, draft years, and victory confetti", async () => {
