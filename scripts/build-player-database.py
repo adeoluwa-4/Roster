@@ -139,7 +139,7 @@ def load_nba_roster(path: Path) -> list[dict]:
             raw,
         )
         if not match:
-            raise ValueError(f"Could not find NBA roster data in {path}")
+            raise ValueError(f"Could not find NBA roster data in {path}") from None
         payload = json.loads(match.group(1))
 
     if isinstance(payload, list):
