@@ -54,7 +54,7 @@ jobs:
           puzzle_start="${REQUESTED_START:-$(date -u +%F)}"
           for attempt in 1 2 3; do
             echo "pipeline attempt ${attempt} for ${puzzle_start}"
-            if .venv/bin/python -m pipeline.daily_roster run --puzzle-start "$puzzle_start" --puzzle-days 90; then
+            if .venv/bin/python -m pipeline.daily_roster run --puzzle-start "$puzzle_start" --puzzle-days 365; then
               exit 0
             fi
             if [ "$attempt" -lt 3 ]; then sleep $((attempt * 5)); fi
