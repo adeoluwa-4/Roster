@@ -104,9 +104,3 @@ The generated [pipeline report](analytics/pipeline_report.md) is the source of t
 - No external basketball provider is scheduled until its API terms, storage rights, and redistribution rights are verified.
 - The DuckDB file is a rebuildable local artifact and is intentionally not committed or queried by the public game at request time.
 - The current npm dependency tree reports audit findings that should be reviewed separately before a dependency upgrade; the verified build itself passes.
-
-## Truthful resume bullets
-
-- Built a DuckDB and dbt Core data platform that resolves 250 player identities, preserves player/roster/rating changes with SCD history, quarantines invalid matches, and exports the dataset powering a production NBA guessing game.
-- Implemented deterministic date-and-seed puzzle generation, idempotent snapshot ingestion, checksummed lineage, structured run metrics, and 40 dbt quality tests across 14 models.
-- Integrated warehouse-generated player and puzzle data into an existing Next.js game and verified the clean pipeline with 7 Python tests, a production build, and 4 rendered-game tests.
