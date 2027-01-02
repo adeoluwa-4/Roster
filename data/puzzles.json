@@ -540,6 +540,1656 @@
       "playerId": "ja-kobe-walter",
       "seed": "daily-roster-v1",
       "selectionHash": "04228727fe323fc09f30989ee960cbb35e63a4886f04ffbbfe884861fee2c105"
+    },
+    {
+      "date": "2027-01-23",
+      "playerId": "cade-cunningham",
+      "seed": "daily-roster-v1",
+      "selectionHash": "0024592ce1e8d2731efaf9b2de8e613fdb5f80288565d74f09f9372d64956c1b"
+    },
+    {
+      "date": "2027-01-24",
+      "playerId": "dalton-knecht",
+      "seed": "daily-roster-v1",
+      "selectionHash": "01450adcd7e75007b1fbf1370941475143dfa9d210b070e25717a8d392531328"
+    },
+    {
+      "date": "2027-01-25",
+      "playerId": "ja-morant",
+      "seed": "daily-roster-v1",
+      "selectionHash": "00e47d28cc9174b8c23ab51868eadb5c821e5ad094e8a3e372857cfb0fee6fd7"
+    },
+    {
+      "date": "2027-01-26",
+      "playerId": "stephon-castle",
+      "seed": "daily-roster-v1",
+      "selectionHash": "00fab9d33c465d41c3326cb575cf10e05c30aa06a7830039dd89f21e346e14fe"
+    },
+    {
+      "date": "2027-01-27",
+      "playerId": "gradey-dick",
+      "seed": "daily-roster-v1",
+      "selectionHash": "0134fd56276d85155354f872393f25b66ff987b0b9137f1a4442336040ecfc70"
+    },
+    {
+      "date": "2027-01-28",
+      "playerId": "pascal-siakam",
+      "seed": "daily-roster-v1",
+      "selectionHash": "008398747591e748a7462d98462deb88a4b1f1ba3eb3986109221caa0ebc93a5"
+    },
+    {
+      "date": "2027-01-29",
+      "playerId": "onyeka-okongwu",
+      "seed": "daily-roster-v1",
+      "selectionHash": "006ef76c99cfcbc938fb49837bc08469daf8f5bb4522e64db2eb351696d46621"
+    },
+    {
+      "date": "2027-01-30",
+      "playerId": "justin-edwards",
+      "seed": "daily-roster-v1",
+      "selectionHash": "00f2797d5dffbfd586bdb8c97bbebf4dd39ad03f07b4e603591f80ca348174b2"
+    },
+    {
+      "date": "2027-01-31",
+      "playerId": "isaiah-hartenstein",
+      "seed": "daily-roster-v1",
+      "selectionHash": "033218f6974bcbaf7900fa8e9528d63615675946167e062a57ddca0e165967e0"
+    },
+    {
+      "date": "2027-02-01",
+      "playerId": "giannis-antetokounmpo",
+      "seed": "daily-roster-v1",
+      "selectionHash": "0004a7d2df9fae106a13e7bbcf8f0a50f3bd04e39710ca5dfe5197759c1fca7d"
+    },
+    {
+      "date": "2027-02-02",
+      "playerId": "donte-divincenzo",
+      "seed": "daily-roster-v1",
+      "selectionHash": "00c7dbf5715ed4222fda004259f03f90747e368953888c83cb7458994cd60ee8"
+    },
+    {
+      "date": "2027-02-03",
+      "playerId": "kawhi-leonard",
+      "seed": "daily-roster-v1",
+      "selectionHash": "0014ee84477980adaa06b4a8856a67b3f283675d5a1a51791035f298bc67959f"
+    },
+    {
+      "date": "2027-02-04",
+      "playerId": "jake-laravia",
+      "seed": "daily-roster-v1",
+      "selectionHash": "0144b1f7e533632db14ba84e53b816c586ce640616374e6ba0c3b9fb9b5dad0e"
+    },
+    {
+      "date": "2027-02-05",
+      "playerId": "ben-sheppard",
+      "seed": "daily-roster-v1",
+      "selectionHash": "0001431ef0a3906eb4b7a21e5d94a7d448e99a57fbb611ab709b84e56bc13e4f"
+    },
+    {
+      "date": "2027-02-06",
+      "playerId": "tre-johnson",
+      "seed": "daily-roster-v1",
+      "selectionHash": "0084d57996914d117bb25106a5e571f9d3f26c45fa1cbd6f45acda1ac4ee9b73"
+    },
+    {
+      "date": "2027-02-07",
+      "playerId": "guerschon-yabusele",
+      "seed": "daily-roster-v1",
+      "selectionHash": "002777159591d271150966e37103ef35d399e2fc9c3f61318287aad17fc74a2f"
+    },
+    {
+      "date": "2027-02-08",
+      "playerId": "bobby-portis",
+      "seed": "daily-roster-v1",
+      "selectionHash": "018fc78f077ba76f4e0c0eab0314d07b100c9abf040ba256b6e4e43242bbeb93"
+    },
+    {
+      "date": "2027-02-09",
+      "playerId": "james-harden",
+      "seed": "daily-roster-v1",
+      "selectionHash": "00b7f7a9685c337d891d7c13040868f1d39ef8ede45650805ecec1e6af1c2c97"
+    },
+    {
+      "date": "2027-02-10",
+      "playerId": "wendell-carter-jr",
+      "seed": "daily-roster-v1",
+      "selectionHash": "03a6b6623488b0c0411aa9b60e69ea4545e2476fbf4bc1cfc70403827ea2495e"
+    },
+    {
+      "date": "2027-02-11",
+      "playerId": "jake-laravia",
+      "seed": "daily-roster-v1",
+      "selectionHash": "003adb49f607a60d94a5e7d7a073e8aad3a245cdfa3474c62edca9265bc809c0"
+    },
+    {
+      "date": "2027-02-12",
+      "playerId": "tari-eason",
+      "seed": "daily-roster-v1",
+      "selectionHash": "00316cff10d5c819ed9570e8c9cea0c38911f269ec32beafadef4eb9ba576151"
+    },
+    {
+      "date": "2027-02-13",
+      "playerId": "andrew-nembhard",
+      "seed": "daily-roster-v1",
+      "selectionHash": "004869d562593b0f73617a2b17b65fb41c4eb7000f9187dc2e9f12f46678bda7"
+    },
+    {
+      "date": "2027-02-14",
+      "playerId": "aaron-wiggins",
+      "seed": "daily-roster-v1",
+      "selectionHash": "0084eb5be2379b4283cbc9099a81a23b53a73f72e1a9c73a44a086f77ab00278"
+    },
+    {
+      "date": "2027-02-15",
+      "playerId": "devin-carter",
+      "seed": "daily-roster-v1",
+      "selectionHash": "00e9bebc88afbf910454711f052eb8930dc7fcf4963456ae6b2f17ea5c88820f"
+    },
+    {
+      "date": "2027-02-16",
+      "playerId": "deni-avdija",
+      "seed": "daily-roster-v1",
+      "selectionHash": "00c340bced36637099d975408bf60f3ef8154c6d3a31711abb6605aa0a3369ac"
+    },
+    {
+      "date": "2027-02-17",
+      "playerId": "nic-claxton",
+      "seed": "daily-roster-v1",
+      "selectionHash": "04332a4212730aaac019343469913c772425a2875435146c19e0dfbc93437181"
+    },
+    {
+      "date": "2027-02-18",
+      "playerId": "jaime-jaquez-jr",
+      "seed": "daily-roster-v1",
+      "selectionHash": "019b0ab2fb6947f90c043600b756c191b945020c751ee81b7496dedd8ee5f0fb"
+    },
+    {
+      "date": "2027-02-19",
+      "playerId": "bub-carrington",
+      "seed": "daily-roster-v1",
+      "selectionHash": "0013e824b01c6e29573bc57688bc1cfcafe0804ffb6c411a84e8e40d2dd172e7"
+    },
+    {
+      "date": "2027-02-20",
+      "playerId": "karlo-matkovic",
+      "seed": "daily-roster-v1",
+      "selectionHash": "001dbd93ad84867b75c9b8b03370a6131a1e57d12734e5f0743d8b505fbd795f"
+    },
+    {
+      "date": "2027-02-21",
+      "playerId": "gradey-dick",
+      "seed": "daily-roster-v1",
+      "selectionHash": "017cf8bc79da7b97591aaeac140f6c2f4a0fafdaf5dc39aceb152e607d9549c3"
+    },
+    {
+      "date": "2027-02-22",
+      "playerId": "d-angelo-russell",
+      "seed": "daily-roster-v1",
+      "selectionHash": "00f728a1972d20e8e41c1f89b514f34cb6589855cbff09f1e1889c4ceebe87d4"
+    },
+    {
+      "date": "2027-02-23",
+      "playerId": "grayson-allen",
+      "seed": "daily-roster-v1",
+      "selectionHash": "001958819c3f26a1bc6357cf0a50890cb367e0bff3f437b6b41f4d8e4dea21e5"
+    },
+    {
+      "date": "2027-02-24",
+      "playerId": "vj-edgecombe",
+      "seed": "daily-roster-v1",
+      "selectionHash": "0042dca8b6f531aec19da5da380724fbb0a94a289506b59980a8c565d21009c9"
+    },
+    {
+      "date": "2027-02-25",
+      "playerId": "mike-conley",
+      "seed": "daily-roster-v1",
+      "selectionHash": "01232aff89b5cd71217c0bad690c7117593621b8658a91985c5ad1ecc5f29e24"
+    },
+    {
+      "date": "2027-02-26",
+      "playerId": "caleb-martin",
+      "seed": "daily-roster-v1",
+      "selectionHash": "00d6c81613f3b32864ae885f67a107112aa06652dc490946a438cb470b9115ca"
+    },
+    {
+      "date": "2027-02-27",
+      "playerId": "jaren-jackson-jr",
+      "seed": "daily-roster-v1",
+      "selectionHash": "00d0808e5aed19f6351ebe0266395175d0c4f49f6c9fe38e81169d25b42b09fa"
+    },
+    {
+      "date": "2027-02-28",
+      "playerId": "isaiah-hartenstein",
+      "seed": "daily-roster-v1",
+      "selectionHash": "00f70cb6ba65042622783ccc284aaf7a01319b2aad1cdcebeb35626624352d65"
+    },
+    {
+      "date": "2027-03-01",
+      "playerId": "trae-young",
+      "seed": "daily-roster-v1",
+      "selectionHash": "017f574a4b1d0294782468aa1de9d534fdbd04207e27c0ac61a93c616f019d7d"
+    },
+    {
+      "date": "2027-03-02",
+      "playerId": "cameron-johnson",
+      "seed": "daily-roster-v1",
+      "selectionHash": "0037fb7fcfffd349ac8e9b792ba052f07565e653bd5c4d41deffa58ba6b0c2e6"
+    },
+    {
+      "date": "2027-03-03",
+      "playerId": "bub-carrington",
+      "seed": "daily-roster-v1",
+      "selectionHash": "005bfba8a7386460d7944358e7958231dbe571889fe44bdac0494be08c280ca9"
+    },
+    {
+      "date": "2027-03-04",
+      "playerId": "jarred-vanderbilt",
+      "seed": "daily-roster-v1",
+      "selectionHash": "002f0a5b8dddbb94eef79afe80ce5b18ebe56a484a0dcd2b10c57b7ca3ab4dd6"
+    },
+    {
+      "date": "2027-03-05",
+      "playerId": "tim-hardaway-jr",
+      "seed": "daily-roster-v1",
+      "selectionHash": "0255584ab9fbc26649f39f9aac525bb48301905cc58504e34764f1ba46de1926"
+    },
+    {
+      "date": "2027-03-06",
+      "playerId": "ty-jerome",
+      "seed": "daily-roster-v1",
+      "selectionHash": "01dec90eefcbe15c5d45a75b9dbd83770cb20febb3f3af724dd50881621f31b9"
+    },
+    {
+      "date": "2027-03-07",
+      "playerId": "max-strus",
+      "seed": "daily-roster-v1",
+      "selectionHash": "007fa6bee2a7083a7992055bac1154097f6ca183afa55816dc16b1a407b60104"
+    },
+    {
+      "date": "2027-03-08",
+      "playerId": "tre-jones",
+      "seed": "daily-roster-v1",
+      "selectionHash": "01e275b73ca717f4b04babb659bce1aa097374c237f04b96c67f5eed2f516df8"
+    },
+    {
+      "date": "2027-03-09",
+      "playerId": "jay-huff",
+      "seed": "daily-roster-v1",
+      "selectionHash": "02b00601becf7b4e01f819e049ceba5f2cc5e10f83adcecad7dca9376921e3e6"
+    },
+    {
+      "date": "2027-03-10",
+      "playerId": "brice-sensabaugh",
+      "seed": "daily-roster-v1",
+      "selectionHash": "0172f4218c9e30b5b5f5d1e7c66c8c0864184db4e54d4517a6c5735f06dd61b9"
+    },
+    {
+      "date": "2027-03-11",
+      "playerId": "caris-levert",
+      "seed": "daily-roster-v1",
+      "selectionHash": "0003b37b63133f8822f5895b32ce573341a0025dc0b80bf6bcd474aa6b12dbbe"
+    },
+    {
+      "date": "2027-03-12",
+      "playerId": "tyrese-maxey",
+      "seed": "daily-roster-v1",
+      "selectionHash": "009acfa82d6f3accb25d383d099f6f7f093a6cda70be93dc7366e641c0f4df8b"
+    },
+    {
+      "date": "2027-03-13",
+      "playerId": "peyton-watson",
+      "seed": "daily-roster-v1",
+      "selectionHash": "00837ee045325709bb071384c71aded519880635a21dccf960de8b2a471049b5"
+    },
+    {
+      "date": "2027-03-14",
+      "playerId": "max-christie",
+      "seed": "daily-roster-v1",
+      "selectionHash": "0096707c9fbefb5a2eac8ffb6052a1bbf32ad4ea086b3c203ac4138bb7ea3772"
+    },
+    {
+      "date": "2027-03-15",
+      "playerId": "jakob-poeltl",
+      "seed": "daily-roster-v1",
+      "selectionHash": "00c928fc2767aa71ca9cf56044862444fed4ed9ae7f0f99f5bdaf79590d22828"
+    },
+    {
+      "date": "2027-03-16",
+      "playerId": "pascal-siakam",
+      "seed": "daily-roster-v1",
+      "selectionHash": "00433c7d7e2c862e4e520e7940c3c61b1389aaf034a6bf0b9be325bae2c00790"
+    },
+    {
+      "date": "2027-03-17",
+      "playerId": "kevin-huerter",
+      "seed": "daily-roster-v1",
+      "selectionHash": "020658a332e7785bf5ad399f9f9eb6942a895bb0fa4c3195df80d2aec5e14234"
+    },
+    {
+      "date": "2027-03-18",
+      "playerId": "adem-bona",
+      "seed": "daily-roster-v1",
+      "selectionHash": "00956e9c161ed35939cd4f073c6e86cf7ff2ab65b27f77c08ea8986bd7a2e9c9"
+    },
+    {
+      "date": "2027-03-19",
+      "playerId": "bilal-coulibaly",
+      "seed": "daily-roster-v1",
+      "selectionHash": "008b8e92608c7d5faced67897ba3e5a239143ce512514182322e7f56f59881c4"
+    },
+    {
+      "date": "2027-03-20",
+      "playerId": "moritz-wagner",
+      "seed": "daily-roster-v1",
+      "selectionHash": "005f6e3d8f1bca03aa8d94d1d592cc21ff63c6efa48ff8e2e98abfb8ae0dcf15"
+    },
+    {
+      "date": "2027-03-21",
+      "playerId": "robert-williams-iii",
+      "seed": "daily-roster-v1",
+      "selectionHash": "0116e8e9ca1819256383518ac4f5e6aa46061c060de54a65960f27a6fd73874e"
+    },
+    {
+      "date": "2027-03-22",
+      "playerId": "ivica-zubac",
+      "seed": "daily-roster-v1",
+      "selectionHash": "013d053e7d58f4f07d14a98ae78eeb89afdbf4d8c10f4a35c09a91d0e8d1e747"
+    },
+    {
+      "date": "2027-03-23",
+      "playerId": "anthony-edwards",
+      "seed": "daily-roster-v1",
+      "selectionHash": "004d38f76afa713411c79eaa1870ceeade82cf1e6c6d545111c1847d92f64e5e"
+    },
+    {
+      "date": "2027-03-24",
+      "playerId": "jalen-green",
+      "seed": "daily-roster-v1",
+      "selectionHash": "00a665439bb639f08a8fa2af43d947e337eef554cfabddf61df42c810a59e65d"
+    },
+    {
+      "date": "2027-03-25",
+      "playerId": "dylan-harper",
+      "seed": "daily-roster-v1",
+      "selectionHash": "003f2df050b37a57dde652cdf188822bf9eaffaf59cb6666001932cf7edbdb0d"
+    },
+    {
+      "date": "2027-03-26",
+      "playerId": "royce-o-neale",
+      "seed": "daily-roster-v1",
+      "selectionHash": "00208735839ae91ac312223c3bd74c73e7a2610b0df85f5996cd68802dad1382"
+    },
+    {
+      "date": "2027-03-27",
+      "playerId": "brandon-ingram",
+      "seed": "daily-roster-v1",
+      "selectionHash": "006c5f35da421d60e07dc7efab61d5f026fa7acf980a34600f78b0562ea05399"
+    },
+    {
+      "date": "2027-03-28",
+      "playerId": "myles-turner",
+      "seed": "daily-roster-v1",
+      "selectionHash": "0139e39d2acd1763e5dcb215493829e767683e44a893acf563eb7ae7b461d133"
+    },
+    {
+      "date": "2027-03-29",
+      "playerId": "immanuel-quickley",
+      "seed": "daily-roster-v1",
+      "selectionHash": "0010475c15a6a34e2dcc78cea94e8e3a3d6c748c3b798dc972f2c2bbc786e4e9"
+    },
+    {
+      "date": "2027-03-30",
+      "playerId": "aaron-gordon",
+      "seed": "daily-roster-v1",
+      "selectionHash": "00149e1a73fbd207284fa64db488e52d5f740a1867938edf495ca59daf21b7c2"
+    },
+    {
+      "date": "2027-03-31",
+      "playerId": "jaime-jaquez-jr",
+      "seed": "daily-roster-v1",
+      "selectionHash": "00a4e7951e9802b05bc4f93b57c2f12714ca7884b2826e99aa239e9facf87c37"
+    },
+    {
+      "date": "2027-04-01",
+      "playerId": "guerschon-yabusele",
+      "seed": "daily-roster-v1",
+      "selectionHash": "011e1ec1e659b101a887269a7aa069bb2bca01144db36f475672a3bf74842315"
+    },
+    {
+      "date": "2027-04-02",
+      "playerId": "jaden-mcdaniels",
+      "seed": "daily-roster-v1",
+      "selectionHash": "00554d0a92a6299a3ac2756d6bb1fe719f4a7b15645dfd32541a3ee29744871d"
+    },
+    {
+      "date": "2027-04-03",
+      "playerId": "keldon-johnson",
+      "seed": "daily-roster-v1",
+      "selectionHash": "0129ab633f67e003be4aa4a0a9a4d0b59b7e63349daa110c8e73dfe7aa661076"
+    },
+    {
+      "date": "2027-04-04",
+      "playerId": "brandin-podziemski",
+      "seed": "daily-roster-v1",
+      "selectionHash": "012105eaa476ccf7fa2de68261aaef04501f878bc9a9e3ddb9fbfa05ac5cb167"
+    },
+    {
+      "date": "2027-04-05",
+      "playerId": "alex-sarr",
+      "seed": "daily-roster-v1",
+      "selectionHash": "008ebf6bba78a7007ab50332f03c505b2c21d60fd8ff096180553a0b79a6aee7"
+    },
+    {
+      "date": "2027-04-06",
+      "playerId": "norman-powell",
+      "seed": "daily-roster-v1",
+      "selectionHash": "0059a6fea816b6f76beed2a1352fcbd0616b199df5776d123e868a16b3a16499"
+    },
+    {
+      "date": "2027-04-07",
+      "playerId": "james-harden",
+      "seed": "daily-roster-v1",
+      "selectionHash": "005aae4501ac4d906ab10bd46f778f7ef0d53056aef5b79cf2a346330d27fc49"
+    },
+    {
+      "date": "2027-04-08",
+      "playerId": "bam-adebayo",
+      "seed": "daily-roster-v1",
+      "selectionHash": "01c66fda962e905782cdcde7425bd3d981a897ddcb5a1b861c5fa5acc693078c"
+    },
+    {
+      "date": "2027-04-09",
+      "playerId": "miles-bridges",
+      "seed": "daily-roster-v1",
+      "selectionHash": "0295a3d3c2cddb2c8c1ada4aa024ad28c699e32325b1449d37c87f0dc4ec2593"
+    },
+    {
+      "date": "2027-04-10",
+      "playerId": "shai-gilgeous-alexander",
+      "seed": "daily-roster-v1",
+      "selectionHash": "00059c57c95befab98bf9264e910f521e89f299a9e295cc72f23a377b333e1ed"
+    },
+    {
+      "date": "2027-04-11",
+      "playerId": "daniel-gafford",
+      "seed": "daily-roster-v1",
+      "selectionHash": "018f16794288f8d4ccbe4293cd79da20376f47b3347cff41896fd10c8ae609d3"
+    },
+    {
+      "date": "2027-04-12",
+      "playerId": "victor-wembanyama",
+      "seed": "daily-roster-v1",
+      "selectionHash": "00a8fba5c0435743ff79bc0f97607ce6c4b7ed61fdb17170088531a9537d9875"
+    },
+    {
+      "date": "2027-04-13",
+      "playerId": "brice-sensabaugh",
+      "seed": "daily-roster-v1",
+      "selectionHash": "018ae79c1647a36a9df7227e822de2a1e8c7669b3b52cc111622bd28cd1e697b"
+    },
+    {
+      "date": "2027-04-14",
+      "playerId": "royce-o-neale",
+      "seed": "daily-roster-v1",
+      "selectionHash": "01e11833b1a387772b80ca801026e045856b3bd7c7c618d8c544963174c2a680"
+    },
+    {
+      "date": "2027-04-15",
+      "playerId": "isaiah-hartenstein",
+      "seed": "daily-roster-v1",
+      "selectionHash": "00146aa0c6a6a654149725e4f1bd96e18266776bc3d7a2f266cdfd735ffc8455"
+    },
+    {
+      "date": "2027-04-16",
+      "playerId": "john-collins",
+      "seed": "daily-roster-v1",
+      "selectionHash": "0025147feb8a7ac1c8382ebeed779b23ea0ab032de27932e7a89519953c05711"
+    },
+    {
+      "date": "2027-04-17",
+      "playerId": "toumani-camara",
+      "seed": "daily-roster-v1",
+      "selectionHash": "0069dd29e2b01c366a6899c0437b65e12681249dda539607a5ee061e5002fed5"
+    },
+    {
+      "date": "2027-04-18",
+      "playerId": "herbert-jones",
+      "seed": "daily-roster-v1",
+      "selectionHash": "004f438a8d48601232ecb2e08c21432ce2d858c73533090e4808d47b97c9e853"
+    },
+    {
+      "date": "2027-04-19",
+      "playerId": "aaron-gordon",
+      "seed": "daily-roster-v1",
+      "selectionHash": "005f1f61d406160570cb11f000f1a012b8d8af21908c28423eb0b4916d8c8c95"
+    },
+    {
+      "date": "2027-04-20",
+      "playerId": "tyus-jones",
+      "seed": "daily-roster-v1",
+      "selectionHash": "00357f739af6542da929c42fe284b06184f5e223b99aab762d46fe96a2282df7"
+    },
+    {
+      "date": "2027-04-21",
+      "playerId": "grayson-allen",
+      "seed": "daily-roster-v1",
+      "selectionHash": "01d2296ccb0f6f6f96b83938dd880409890a09101f26d2da3de6b8cfc99c51d5"
+    },
+    {
+      "date": "2027-04-22",
+      "playerId": "deni-avdija",
+      "seed": "daily-roster-v1",
+      "selectionHash": "00679e092979c77573b8287d13cf7d09b331815f6e845bf6d7a86211553506b0"
+    },
+    {
+      "date": "2027-04-23",
+      "playerId": "bobby-portis",
+      "seed": "daily-roster-v1",
+      "selectionHash": "008fd61b312ce256a2670454a9a2a76cdc5385262ffb5026ff5de0ffae8e63d7"
+    },
+    {
+      "date": "2027-04-24",
+      "playerId": "franz-wagner",
+      "seed": "daily-roster-v1",
+      "selectionHash": "000a64d86662337360540708050d88cd16311334a7d659865a6e1020d3c36743"
+    },
+    {
+      "date": "2027-04-25",
+      "playerId": "dennis-schroder",
+      "seed": "daily-roster-v1",
+      "selectionHash": "001f731f47a4c032604745e22721eb3e72341be1530ebcb1a7af8a0122037438"
+    },
+    {
+      "date": "2027-04-26",
+      "playerId": "paolo-banchero",
+      "seed": "daily-roster-v1",
+      "selectionHash": "021525f9fff6af0f442edcfdeb3d5b0a2dbceaba5a5cff4c016f68ae72ef1fae"
+    },
+    {
+      "date": "2027-04-27",
+      "playerId": "bobby-portis",
+      "seed": "daily-roster-v1",
+      "selectionHash": "00ea8fd91fae2402b024a8de4e703253bb21001893c7f1e64b74f6bfe25ad3a1"
+    },
+    {
+      "date": "2027-04-28",
+      "playerId": "josh-giddey",
+      "seed": "daily-roster-v1",
+      "selectionHash": "0027c78ba638123aad505d23bc6b214659d9342ffaec4c90a7def1b8725882dd"
+    },
+    {
+      "date": "2027-04-29",
+      "playerId": "mitchell-robinson",
+      "seed": "daily-roster-v1",
+      "selectionHash": "016d99573a21427ffb0ec19b164d38461402188d1ea9ec64347e07095f30d7d0"
+    },
+    {
+      "date": "2027-04-30",
+      "playerId": "devin-booker",
+      "seed": "daily-roster-v1",
+      "selectionHash": "027abfb7ecd41871a12efa8ec21cfce54c25a452d4b9e5cbea373fedb8d5cc2d"
+    },
+    {
+      "date": "2027-05-01",
+      "playerId": "cj-mccollum",
+      "seed": "daily-roster-v1",
+      "selectionHash": "0019bfc100ab3621919513c67e40a4e1b3f4794ebba46907551ea9bbec1d7495"
+    },
+    {
+      "date": "2027-05-02",
+      "playerId": "derrick-jones-jr",
+      "seed": "daily-roster-v1",
+      "selectionHash": "0018edba0673db48532128271438671be0d15d32a48188014a8a8083f9a0349e"
+    },
+    {
+      "date": "2027-05-03",
+      "playerId": "jalen-smith",
+      "seed": "daily-roster-v1",
+      "selectionHash": "01166f4819ae1d23a1070ca1d5f628aa706c80ce94a5fff68645e9361509cee8"
+    },
+    {
+      "date": "2027-05-04",
+      "playerId": "kelly-oubre-jr",
+      "seed": "daily-roster-v1",
+      "selectionHash": "003114cf83d84a1a944ed9e121dc9e4c774fdb2bfa1792ea67b2cb12d7804bbb"
+    },
+    {
+      "date": "2027-05-05",
+      "playerId": "alex-sarr",
+      "seed": "daily-roster-v1",
+      "selectionHash": "0073139d35aa69336652869649c9232fac3a0e0e000b9dfe544a2f3f0d0359ed"
+    },
+    {
+      "date": "2027-05-06",
+      "playerId": "cade-cunningham",
+      "seed": "daily-roster-v1",
+      "selectionHash": "007a969c8dd61eedf19b9700fb7702fc5b86c3bfc718af26455a4323bbefd423"
+    },
+    {
+      "date": "2027-05-07",
+      "playerId": "kenrich-williams",
+      "seed": "daily-roster-v1",
+      "selectionHash": "0036405e8ed3c4f13cf5fc434d5ad8b1b13925fd9255291984b7f19aec586200"
+    },
+    {
+      "date": "2027-05-08",
+      "playerId": "matas-buzelis",
+      "seed": "daily-roster-v1",
+      "selectionHash": "009b83aa2324530da4aa0330f42b1666faaee16054011cc2318c7a00b9e665ed"
+    },
+    {
+      "date": "2027-05-09",
+      "playerId": "john-collins",
+      "seed": "daily-roster-v1",
+      "selectionHash": "00fa0e0a47014db4cce69c528ea1846e3e98ebec91fb2994c3db01785a0654db"
+    },
+    {
+      "date": "2027-05-10",
+      "playerId": "aj-johnson",
+      "seed": "daily-roster-v1",
+      "selectionHash": "00232dc3f31309811635c9bf19bb3512934c827c987aa832963c5e438f71c69d"
+    },
+    {
+      "date": "2027-05-11",
+      "playerId": "kevin-huerter",
+      "seed": "daily-roster-v1",
+      "selectionHash": "006e5417dda491ef9ed55bf720abdc48ec985cab4b68f32a817defd49855d2a3"
+    },
+    {
+      "date": "2027-05-12",
+      "playerId": "khris-middleton",
+      "seed": "daily-roster-v1",
+      "selectionHash": "018b9f781dfadf4b795d2221d78db3e6b24af3f5fddec67ddbbb5efde7f60824"
+    },
+    {
+      "date": "2027-05-13",
+      "playerId": "nikola-vucevic",
+      "seed": "daily-roster-v1",
+      "selectionHash": "003467edb7c0c62a8a64f5ceec3f1fb08103eeebe6f5b3dbf0fbd977f021d2a9"
+    },
+    {
+      "date": "2027-05-14",
+      "playerId": "jaylen-brown",
+      "seed": "daily-roster-v1",
+      "selectionHash": "029b3d5ca188f64ee2db0fbfa789ae8c42b15c76f03ea549ab37199da4ddb394"
+    },
+    {
+      "date": "2027-05-15",
+      "playerId": "cameron-johnson",
+      "seed": "daily-roster-v1",
+      "selectionHash": "00225cc4103f7af0c13052cceee72fcda991488bc4427dbd4c6628e1c11fb911"
+    },
+    {
+      "date": "2027-05-16",
+      "playerId": "coby-white",
+      "seed": "daily-roster-v1",
+      "selectionHash": "008fc18f59a80efb2cc5414a2acf9da45e1323d297543dfb5a90745c5653bc08"
+    },
+    {
+      "date": "2027-05-17",
+      "playerId": "miles-mcbride",
+      "seed": "daily-roster-v1",
+      "selectionHash": "0026d296ff2bc095a284c53a35112c0b7284ed8192947dfc3aef99492e6b26e1"
+    },
+    {
+      "date": "2027-05-18",
+      "playerId": "peyton-watson",
+      "seed": "daily-roster-v1",
+      "selectionHash": "008e381ccf993fa1748de9c20d6670e5583e16d6d388d3bc27b57a3f1bc38323"
+    },
+    {
+      "date": "2027-05-19",
+      "playerId": "kyle-filipowski",
+      "seed": "daily-roster-v1",
+      "selectionHash": "00b358c37a9167612c9a730c62d6a4e37a5257d17ae26110ffc407785e20a43c"
+    },
+    {
+      "date": "2027-05-20",
+      "playerId": "tre-mann",
+      "seed": "daily-roster-v1",
+      "selectionHash": "01a70035ef1697bed6fa17a47677967f61e01075e8f757aac9d85dfd09482eb2"
+    },
+    {
+      "date": "2027-05-21",
+      "playerId": "stephen-curry",
+      "seed": "daily-roster-v1",
+      "selectionHash": "00433abfba18741bdf70c9366a4fbf76fcced7949a80954f1a760b7e7056b88d"
+    },
+    {
+      "date": "2027-05-22",
+      "playerId": "michael-porter-jr",
+      "seed": "daily-roster-v1",
+      "selectionHash": "00c03fb4a52df574350d41af749375be2ccc978eef67e6fb624ffbfca2d25603"
+    },
+    {
+      "date": "2027-05-23",
+      "playerId": "isaac-okoro",
+      "seed": "daily-roster-v1",
+      "selectionHash": "021228741a0d4d0432bdc8880681a0d0e7fc6643047b1366bf995b2621b8ca95"
+    },
+    {
+      "date": "2027-05-24",
+      "playerId": "cameron-johnson",
+      "seed": "daily-roster-v1",
+      "selectionHash": "003becbebabdbbed234e33634de44466f1c21583ec931b88615732cc064fad68"
+    },
+    {
+      "date": "2027-05-25",
+      "playerId": "dereck-lively-ii",
+      "seed": "daily-roster-v1",
+      "selectionHash": "00150619001367c9af1ca43202b6cc082f3d8f7f77d80a3d926356161d5e361c"
+    },
+    {
+      "date": "2027-05-26",
+      "playerId": "bradley-beal",
+      "seed": "daily-roster-v1",
+      "selectionHash": "01e092bd235716070860d667cbebb64fc394ff5c2f5673b7ec849249a0243603"
+    },
+    {
+      "date": "2027-05-27",
+      "playerId": "deandre-ayton",
+      "seed": "daily-roster-v1",
+      "selectionHash": "00d27f5f0203d302c4366190caf118cd50349b3ed38141ec4133d470c05bb74d"
+    },
+    {
+      "date": "2027-05-28",
+      "playerId": "pascal-siakam",
+      "seed": "daily-roster-v1",
+      "selectionHash": "002138ac2a80c24a7c9d9b467fbee71cc3baea0a99a3e94c91b15a25feffc0bd"
+    },
+    {
+      "date": "2027-05-29",
+      "playerId": "khris-middleton",
+      "seed": "daily-roster-v1",
+      "selectionHash": "000845c33f78d00d0ef29d7bb8482253660a4f4b4ab5e433b35e1db7d3cafaa7"
+    },
+    {
+      "date": "2027-05-30",
+      "playerId": "victor-wembanyama",
+      "seed": "daily-roster-v1",
+      "selectionHash": "0005ec2be6760e3f7f059c7843d2d3184e378370d6d7904da9422410a63fe715"
+    },
+    {
+      "date": "2027-05-31",
+      "playerId": "gradey-dick",
+      "seed": "daily-roster-v1",
+      "selectionHash": "003148f88d4da8edc3a047bbcf3cd4066ed574ee516a7c4bfac3d32213398195"
+    },
+    {
+      "date": "2027-06-01",
+      "playerId": "obi-toppin",
+      "seed": "daily-roster-v1",
+      "selectionHash": "01e60e57dd18f08877306b53f2e4b5f1b5ca3f1746001d42416b1b5118c9cad7"
+    },
+    {
+      "date": "2027-06-02",
+      "playerId": "de-aaron-fox",
+      "seed": "daily-roster-v1",
+      "selectionHash": "001337b7e2153516f9cd13cf65c883b57ccdb65075e22914997f82761883be3b"
+    },
+    {
+      "date": "2027-06-03",
+      "playerId": "aaron-wiggins",
+      "seed": "daily-roster-v1",
+      "selectionHash": "0025904f45dafe1b26c899dbc8da275889a2ccdd1429fac2f28573df219145d4"
+    },
+    {
+      "date": "2027-06-04",
+      "playerId": "brandin-podziemski",
+      "seed": "daily-roster-v1",
+      "selectionHash": "0041ca2757931e99a0350836ac1ad4e44931fa9b7d57dd3ab74397b2265ef763"
+    },
+    {
+      "date": "2027-06-05",
+      "playerId": "ryan-rollins",
+      "seed": "daily-roster-v1",
+      "selectionHash": "000ab79e28a2b32aa2bd61cc00f80f27997c032598926d3414b63f2db6c01bcc"
+    },
+    {
+      "date": "2027-06-06",
+      "playerId": "dylan-harper",
+      "seed": "daily-roster-v1",
+      "selectionHash": "0064882760db33f5e53063aad4315c6531092a2e1f1ec02ad50b734d21139965"
+    },
+    {
+      "date": "2027-06-07",
+      "playerId": "donovan-clingan",
+      "seed": "daily-roster-v1",
+      "selectionHash": "00a31c59af97b3dafd48f2eeef38bec5b479e6b265a9c353ba598f1e1bd607df"
+    },
+    {
+      "date": "2027-06-08",
+      "playerId": "christian-braun",
+      "seed": "daily-roster-v1",
+      "selectionHash": "004c41fa259c52556c66a7468f39989128d081b80ffe44cf0530fd09ad0f1ddf"
+    },
+    {
+      "date": "2027-06-09",
+      "playerId": "anthony-davis",
+      "seed": "daily-roster-v1",
+      "selectionHash": "004e09c542bd7c0bbc1bcca7c37a1775e2df9789216f580065c09e5d0f0d0cd9"
+    },
+    {
+      "date": "2027-06-10",
+      "playerId": "tyrese-haliburton",
+      "seed": "daily-roster-v1",
+      "selectionHash": "01447f78514bfad262b2df76222119edce83bc085a1678ca5bc4dc00a03c9fea"
+    },
+    {
+      "date": "2027-06-11",
+      "playerId": "wendell-carter-jr",
+      "seed": "daily-roster-v1",
+      "selectionHash": "00f30742dd3b798ad953ae75f8e2f87b4bcbf230f4ec81e48b0b0bb6dc5930e1"
+    },
+    {
+      "date": "2027-06-12",
+      "playerId": "matas-buzelis",
+      "seed": "daily-roster-v1",
+      "selectionHash": "01fdf701064a28ca34046ac30607c181d9c163e574040690e5197311a693648d"
+    },
+    {
+      "date": "2027-06-13",
+      "playerId": "ryan-rollins",
+      "seed": "daily-roster-v1",
+      "selectionHash": "0040995a908f112a031349502c80b5759a24912ccf5923ee93e61415465c4c45"
+    },
+    {
+      "date": "2027-06-14",
+      "playerId": "luke-kennard",
+      "seed": "daily-roster-v1",
+      "selectionHash": "01518ee3e2a01b1ca4c1c3875f21d47fd7b54ffe2048e41365ff05e1bc901397"
+    },
+    {
+      "date": "2027-06-15",
+      "playerId": "darius-garland",
+      "seed": "daily-roster-v1",
+      "selectionHash": "0096a2c4519a5a51f4c00215f092aff1303c93cf28bcdf5ab0e8a6b7e4a5f0b5"
+    },
+    {
+      "date": "2027-06-16",
+      "playerId": "aj-green",
+      "seed": "daily-roster-v1",
+      "selectionHash": "00cf3cff0a190f79eaf1a8db78970e1ce3ea949c11bb7e015f1e903aee715b1b"
+    },
+    {
+      "date": "2027-06-17",
+      "playerId": "kel-el-ware",
+      "seed": "daily-roster-v1",
+      "selectionHash": "0274bb9cdd02c235e4d152064a8a5c33c8fa208e802c1ce2c93a759bae639c1b"
+    },
+    {
+      "date": "2027-06-18",
+      "playerId": "justin-edwards",
+      "seed": "daily-roster-v1",
+      "selectionHash": "016ebe827af44b0dce00b29f1b5d834a4c2c02cfffadb259e78d84a9a89655e8"
+    },
+    {
+      "date": "2027-06-19",
+      "playerId": "lauri-markkanen",
+      "seed": "daily-roster-v1",
+      "selectionHash": "00b3840bde549df90b135095655aaeb483b15339e7cf4338cafb76013907aaee"
+    },
+    {
+      "date": "2027-06-20",
+      "playerId": "tobias-harris",
+      "seed": "daily-roster-v1",
+      "selectionHash": "00072949103bacd52b0f8d0ae95060c151977a8f55afaa3db14c65298e4a01b8"
+    },
+    {
+      "date": "2027-06-21",
+      "playerId": "max-christie",
+      "seed": "daily-roster-v1",
+      "selectionHash": "002ef6aea8d242661243c2fb3d32cab29dcc109ea0914520cf7a7b1255f90b8b"
+    },
+    {
+      "date": "2027-06-22",
+      "playerId": "aj-green",
+      "seed": "daily-roster-v1",
+      "selectionHash": "00f5c7b97d578646564e51fce02447135e99a7a3b12dcdb067358e9622c286c6"
+    },
+    {
+      "date": "2027-06-23",
+      "playerId": "miles-bridges",
+      "seed": "daily-roster-v1",
+      "selectionHash": "02545134de8a29bdb9f8f6c5c2518b3b8ac73083417d1e10156a618d4d552c8d"
+    },
+    {
+      "date": "2027-06-24",
+      "playerId": "ayo-dosunmu",
+      "seed": "daily-roster-v1",
+      "selectionHash": "00289aa13e2b56a892478e81d68804c7f8141b8077b4ca188d9f0d5084fd1fe2"
+    },
+    {
+      "date": "2027-06-25",
+      "playerId": "gary-trent-jr",
+      "seed": "daily-roster-v1",
+      "selectionHash": "0009ab0522f3b40349e5d022c8a8e4199074d8cc62f8de3225d10d883ebc138e"
+    },
+    {
+      "date": "2027-06-26",
+      "playerId": "santi-aldama",
+      "seed": "daily-roster-v1",
+      "selectionHash": "021135a739b8dd85b1599c931fb23feff3674fd5fb5f82b31d0060bc4aad4a7b"
+    },
+    {
+      "date": "2027-06-27",
+      "playerId": "d-angelo-russell",
+      "seed": "daily-roster-v1",
+      "selectionHash": "01eb7e3441cc5fc820bf451a208f910b18250c753081b0035f6403bd3af47173"
+    },
+    {
+      "date": "2027-06-28",
+      "playerId": "kevin-porter-jr",
+      "seed": "daily-roster-v1",
+      "selectionHash": "00e552ea15326f0895225d635576bd89aee5d453682b3f8f7330cfa1747e6a5d"
+    },
+    {
+      "date": "2027-06-29",
+      "playerId": "andrew-nembhard",
+      "seed": "daily-roster-v1",
+      "selectionHash": "006b92740dbabe069969414a263039b865838d27f2f72ddec53c89419bffadbb"
+    },
+    {
+      "date": "2027-06-30",
+      "playerId": "grayson-allen",
+      "seed": "daily-roster-v1",
+      "selectionHash": "035457ce4118e5ed091a6068096875e0362167a598f52c1f23220262c1daa985"
+    },
+    {
+      "date": "2027-07-01",
+      "playerId": "corey-kispert",
+      "seed": "daily-roster-v1",
+      "selectionHash": "001898591aa50b60efa0d1f2a9686ce354d13e52263dfda39439b2701e8cfcf7"
+    },
+    {
+      "date": "2027-07-02",
+      "playerId": "keldon-johnson",
+      "seed": "daily-roster-v1",
+      "selectionHash": "002a10b53333b4e46776d81cdf8b173f45a69d8ca464e56aa9c930011311c9fc"
+    },
+    {
+      "date": "2027-07-03",
+      "playerId": "shai-gilgeous-alexander",
+      "seed": "daily-roster-v1",
+      "selectionHash": "002e006048a111b6eceee4370873a689f6c9fc54b2be9c332d9d5621b3a1f498"
+    },
+    {
+      "date": "2027-07-04",
+      "playerId": "steven-adams",
+      "seed": "daily-roster-v1",
+      "selectionHash": "00f668a3f8e5e8e3c36291b8a6403cec995c5c4339ec88e0f471cca8a87bf90e"
+    },
+    {
+      "date": "2027-07-05",
+      "playerId": "jeremy-sochan",
+      "seed": "daily-roster-v1",
+      "selectionHash": "0095a1ee485b598d0cc2b9da2654820ab6be581db2ae9b2126ae99759bbef871"
+    },
+    {
+      "date": "2027-07-06",
+      "playerId": "yves-missi",
+      "seed": "daily-roster-v1",
+      "selectionHash": "0013c1f0cf6f086f3d14c7e803fbcec5f5472c5bb5fd9be18bcf41cff8686dc1"
+    },
+    {
+      "date": "2027-07-07",
+      "playerId": "kyshawn-george",
+      "seed": "daily-roster-v1",
+      "selectionHash": "00419e3c2c06aef699fcdae25248123b1eff334153b423e7719fc531b897e49e"
+    },
+    {
+      "date": "2027-07-08",
+      "playerId": "bub-carrington",
+      "seed": "daily-roster-v1",
+      "selectionHash": "0212a822d54ef1522061f56395234fde9c15fc37e19acc9d5d9a7cfa5d6717f4"
+    },
+    {
+      "date": "2027-07-09",
+      "playerId": "jalen-green",
+      "seed": "daily-roster-v1",
+      "selectionHash": "00c6d3a5c1deba97b9b6ceeab80c2fb0eec1b06893af80e800fa06729ff12231"
+    },
+    {
+      "date": "2027-07-10",
+      "playerId": "alex-caruso",
+      "seed": "daily-roster-v1",
+      "selectionHash": "01aed0a09c6617650605792e899a872d1b33f56258a5fb4879b05004630af3fb"
+    },
+    {
+      "date": "2027-07-11",
+      "playerId": "davion-mitchell",
+      "seed": "daily-roster-v1",
+      "selectionHash": "01baa67d26f9e4c4d3527001cee97ab91f70e7984f3cf1acc9abe18318d6c0ce"
+    },
+    {
+      "date": "2027-07-12",
+      "playerId": "jusuf-nurkic",
+      "seed": "daily-roster-v1",
+      "selectionHash": "021e3148afec79286c64e470bcecc6cb6cdff49d008453f532203aca0d0a66dc"
+    },
+    {
+      "date": "2027-07-13",
+      "playerId": "buddy-hield",
+      "seed": "daily-roster-v1",
+      "selectionHash": "0059cdbf6d295fb5ae647d48826cfb67c4b402375ede77181f55911f76e6d2e1"
+    },
+    {
+      "date": "2027-07-14",
+      "playerId": "andrew-wiggins",
+      "seed": "daily-roster-v1",
+      "selectionHash": "0143432e2aa7d95824e76bb464bd5d6fd0b53c43d393354cd42c7b18559548f1"
+    },
+    {
+      "date": "2027-07-15",
+      "playerId": "dereck-lively-ii",
+      "seed": "daily-roster-v1",
+      "selectionHash": "00ce5702a36e195d706ad3df67ae6abf5b84df09c6ed4157ac580f7e7d641dda"
+    },
+    {
+      "date": "2027-07-16",
+      "playerId": "cameron-johnson",
+      "seed": "daily-roster-v1",
+      "selectionHash": "0183ae4e5752fc5364ba18033d3ec957950a78f87b9c70148a5ebe585d82f65e"
+    },
+    {
+      "date": "2027-07-17",
+      "playerId": "kristaps-porzingis",
+      "seed": "daily-roster-v1",
+      "selectionHash": "01b5adc599a843bbb11f3ea935b814c10f290340922730e52d1fb5e3dc0078b2"
+    },
+    {
+      "date": "2027-07-18",
+      "playerId": "isaiah-hartenstein",
+      "seed": "daily-roster-v1",
+      "selectionHash": "00012c08529119e10bf5e94079268e2aad5ebec3e4c1f2901f7e286745aae531"
+    },
+    {
+      "date": "2027-07-19",
+      "playerId": "jordan-clarkson",
+      "seed": "daily-roster-v1",
+      "selectionHash": "001e577d4f01837e6ad8025f95f7cda8121d12cd36e5f2abc2f6a140bc858ae1"
+    },
+    {
+      "date": "2027-07-20",
+      "playerId": "jayson-tatum",
+      "seed": "daily-roster-v1",
+      "selectionHash": "00293a0421b22cdc6354d1df73e4efaddf946264df613e31e052e7548b5d5f70"
+    },
+    {
+      "date": "2027-07-21",
+      "playerId": "dejounte-murray",
+      "seed": "daily-roster-v1",
+      "selectionHash": "009c2e81bf4dfc92633ed32bf719106bd3f34a7b29c6ad0483c5bbcd86a42dfb"
+    },
+    {
+      "date": "2027-07-22",
+      "playerId": "ryan-dunn",
+      "seed": "daily-roster-v1",
+      "selectionHash": "014c4b85fee4f3e65fbdefaa9d57c81c63a547ceccd6acd78703a46cc757c7e6"
+    },
+    {
+      "date": "2027-07-23",
+      "playerId": "miles-mcbride",
+      "seed": "daily-roster-v1",
+      "selectionHash": "00afa96f5489d582dc58b8e99f8661417aca3e8c7eba2b3b9917d7ba27073acd"
+    },
+    {
+      "date": "2027-07-24",
+      "playerId": "kyle-kuzma",
+      "seed": "daily-roster-v1",
+      "selectionHash": "018c189bd73ba80832ef6adc1fcda000913bc4c4fff08c746f398c83703ddab5"
+    },
+    {
+      "date": "2027-07-25",
+      "playerId": "ryan-rollins",
+      "seed": "daily-roster-v1",
+      "selectionHash": "017438903419f8c1abaf5e747efa8584cec4076b79187ca855d08b99942bce0f"
+    },
+    {
+      "date": "2027-07-26",
+      "playerId": "shai-gilgeous-alexander",
+      "seed": "daily-roster-v1",
+      "selectionHash": "00a462b0bb7ca251d8da827d19872f12e0820375e3bc099ac7a4d4284cf1d3c3"
+    },
+    {
+      "date": "2027-07-27",
+      "playerId": "corey-kispert",
+      "seed": "daily-roster-v1",
+      "selectionHash": "005b3e6d0a736eb6e3f9df8287bb1c45db64280ed490349e0a4d420c023ef11d"
+    },
+    {
+      "date": "2027-07-28",
+      "playerId": "norman-powell",
+      "seed": "daily-roster-v1",
+      "selectionHash": "004e561a2470e71ea4aeebe81271a2c6ae6eb61bbb43e4dd37e8653050e7e85b"
+    },
+    {
+      "date": "2027-07-29",
+      "playerId": "ivica-zubac",
+      "seed": "daily-roster-v1",
+      "selectionHash": "001e669df967814c7d78f16ae57cde365d6c1a712cc85ea23e480f5b78415e94"
+    },
+    {
+      "date": "2027-07-30",
+      "playerId": "andre-drummond",
+      "seed": "daily-roster-v1",
+      "selectionHash": "0026b00503a8ee6aea59426e75643ea3d7253292128dd6dc5fb01ea6cf1b0d1d"
+    },
+    {
+      "date": "2027-07-31",
+      "playerId": "caris-levert",
+      "seed": "daily-roster-v1",
+      "selectionHash": "0275b24954e7b44d698b2d189131f7a9f0978174f4b13f16050184fbad790cb2"
+    },
+    {
+      "date": "2027-08-01",
+      "playerId": "jordan-clarkson",
+      "seed": "daily-roster-v1",
+      "selectionHash": "0196bf81043fe0a93cbbbf53bdfde41cf190cfae9fba43cc73821f439b5ab2c0"
+    },
+    {
+      "date": "2027-08-02",
+      "playerId": "jamal-murray",
+      "seed": "daily-roster-v1",
+      "selectionHash": "00177a7ec2e1c8f4115655f2c943cb6d2a535c5bfc334d05d3e462a4bb20477e"
+    },
+    {
+      "date": "2027-08-03",
+      "playerId": "bobby-portis",
+      "seed": "daily-roster-v1",
+      "selectionHash": "02f743153ce1915cd4f49c7dbff780e1cceecd020a6cb48731f955f8278e5cf6"
+    },
+    {
+      "date": "2027-08-04",
+      "playerId": "peyton-watson",
+      "seed": "daily-roster-v1",
+      "selectionHash": "00ba6bc6484cda18ba928012f50bf48547dce17729fcd2684b880a12a8090724"
+    },
+    {
+      "date": "2027-08-05",
+      "playerId": "guerschon-yabusele",
+      "seed": "daily-roster-v1",
+      "selectionHash": "00ff47e0e7ebe06a167320728fedb8265b5338ccef50df88a75ce52a1766e2b9"
+    },
+    {
+      "date": "2027-08-06",
+      "playerId": "kyrie-irving",
+      "seed": "daily-roster-v1",
+      "selectionHash": "006f4b5d7957f3542e4db0e6ae524e6e5af0370d0b30aaed1be7f80190d68c6d"
+    },
+    {
+      "date": "2027-08-07",
+      "playerId": "devin-vassell",
+      "seed": "daily-roster-v1",
+      "selectionHash": "0020e812a7d06390843287bbdd384cf180394880670611e7b76900734a015828"
+    },
+    {
+      "date": "2027-08-08",
+      "playerId": "aj-johnson",
+      "seed": "daily-roster-v1",
+      "selectionHash": "00a297bf7c43d90d71acaa21f2663896edf16c03790fde373d1bc64b5146dec1"
+    },
+    {
+      "date": "2027-08-09",
+      "playerId": "jalen-duren",
+      "seed": "daily-roster-v1",
+      "selectionHash": "020fc118f73fac7b02deab390a0e4d0ebc5a1c0a6dde6735fcc156316027d375"
+    },
+    {
+      "date": "2027-08-10",
+      "playerId": "deandre-ayton",
+      "seed": "daily-roster-v1",
+      "selectionHash": "014833477aa65007d903b49aa8d0a8f43ff081d6cf49ee225816878c9686b7d5"
+    },
+    {
+      "date": "2027-08-11",
+      "playerId": "kelly-oubre-jr",
+      "seed": "daily-roster-v1",
+      "selectionHash": "01c38621a054368636f15a92a28b9056ce80715613036fc19b75b5583b77166f"
+    },
+    {
+      "date": "2027-08-12",
+      "playerId": "cade-cunningham",
+      "seed": "daily-roster-v1",
+      "selectionHash": "007e1b08b01efa374a5a391cbc5e9d7e730ea43f0f6d8df78e6ed851b17a6627"
+    },
+    {
+      "date": "2027-08-13",
+      "playerId": "ace-bailey",
+      "seed": "daily-roster-v1",
+      "selectionHash": "01d24c5898261ba7c4e5dccba3d35365ccc234e1c13664ebaba2bb4d1eb8dca9"
+    },
+    {
+      "date": "2027-08-14",
+      "playerId": "josh-hart",
+      "seed": "daily-roster-v1",
+      "selectionHash": "0198182bd33a2333b1acbd6e23164d8b57d77ef99686d8297d9b135de2b7e0eb"
+    },
+    {
+      "date": "2027-08-15",
+      "playerId": "tre-johnson",
+      "seed": "daily-roster-v1",
+      "selectionHash": "030f0acda16377d4bcbba2b5e7c2d296d31f23800ba2ea5fe07327df79119443"
+    },
+    {
+      "date": "2027-08-16",
+      "playerId": "fred-vanvleet",
+      "seed": "daily-roster-v1",
+      "selectionHash": "00395d410b9abfba9824a25f90de369bce9ed578e6ca3dbfefff0818a40fdbff"
+    },
+    {
+      "date": "2027-08-17",
+      "playerId": "immanuel-quickley",
+      "seed": "daily-roster-v1",
+      "selectionHash": "01a5668f94bd095c814ba107e8d3019374134bab16bc5a7ec6be3cababd4e74a"
+    },
+    {
+      "date": "2027-08-18",
+      "playerId": "zach-collins",
+      "seed": "daily-roster-v1",
+      "selectionHash": "006d446df5b416cf29352b1cd490649a81605f86c8a2cd3bb97b6633c64fa6f7"
+    },
+    {
+      "date": "2027-08-19",
+      "playerId": "karl-anthony-towns",
+      "seed": "daily-roster-v1",
+      "selectionHash": "0061e96aaa1b6def4ecdf64b1150fc10eb606499e1364256e68d8d173c38de4c"
+    },
+    {
+      "date": "2027-08-20",
+      "playerId": "keon-ellis",
+      "seed": "daily-roster-v1",
+      "selectionHash": "00860cd39e2b376075797144ad8248bbc2fc94ba486c0e09ab9534b1b95b8fa1"
+    },
+    {
+      "date": "2027-08-21",
+      "playerId": "marcus-smart",
+      "seed": "daily-roster-v1",
+      "selectionHash": "01bbfb9578f13d23806abb87d4136f15e231508511f59d633a18d54e4442ee44"
+    },
+    {
+      "date": "2027-08-22",
+      "playerId": "dalton-knecht",
+      "seed": "daily-roster-v1",
+      "selectionHash": "00a85f34546962958698a78473ecf560985d11284248d19ff280c16dc173d4e6"
+    },
+    {
+      "date": "2027-08-23",
+      "playerId": "zion-williamson",
+      "seed": "daily-roster-v1",
+      "selectionHash": "009142aad8a9135a5c74308da082f9b5f114c135677c4629b7bb7e86ad2bd4a2"
+    },
+    {
+      "date": "2027-08-24",
+      "playerId": "robert-williams-iii",
+      "seed": "daily-roster-v1",
+      "selectionHash": "0022597ae799c6ef03627d3af28ba809134e276681281e89bba872b1ffd566a0"
+    },
+    {
+      "date": "2027-08-25",
+      "playerId": "aaron-wiggins",
+      "seed": "daily-roster-v1",
+      "selectionHash": "00193cf90b4404d57e2cc0153456ae0d7c0b599afbe24277f5cee78ab9c458a7"
+    },
+    {
+      "date": "2027-08-26",
+      "playerId": "corey-kispert",
+      "seed": "daily-roster-v1",
+      "selectionHash": "00d38a53a4bb4928980a4e8bd8572e104aa85b895f73ca01514a7979894b8091"
+    },
+    {
+      "date": "2027-08-27",
+      "playerId": "jaden-mcdaniels",
+      "seed": "daily-roster-v1",
+      "selectionHash": "000ff09630b09decf6a65f13db325148dc107fe0c41b549e9671e35374cfd18a"
+    },
+    {
+      "date": "2027-08-28",
+      "playerId": "ben-sheppard",
+      "seed": "daily-roster-v1",
+      "selectionHash": "017d9e38fcf6c938cf0208f5a07d255c68602a784e288479200d872f8590a2b0"
+    },
+    {
+      "date": "2027-08-29",
+      "playerId": "khris-middleton",
+      "seed": "daily-roster-v1",
+      "selectionHash": "013a2fe85d74f5f41549dc2e6edcca3e8bf4895b02d7af86381f70f3779eb73b"
+    },
+    {
+      "date": "2027-08-30",
+      "playerId": "dillon-brooks",
+      "seed": "daily-roster-v1",
+      "selectionHash": "002948721675702640c51e0d7098ed4a2ace3f59eb42c437fcedd6e4a546b042"
+    },
+    {
+      "date": "2027-08-31",
+      "playerId": "keon-ellis",
+      "seed": "daily-roster-v1",
+      "selectionHash": "00281e9a717fcd4142f6c084e7784bd1e4238c60a51760c69245f82a2a197fbe"
+    },
+    {
+      "date": "2027-09-01",
+      "playerId": "bam-adebayo",
+      "seed": "daily-roster-v1",
+      "selectionHash": "00d16fe37c994f4e12cf37692259ff668e47d2733442dc94e3296acdc089e541"
+    },
+    {
+      "date": "2027-09-02",
+      "playerId": "jordan-clarkson",
+      "seed": "daily-roster-v1",
+      "selectionHash": "03e7092d1fe9cdf4fa32485fac12d231f92de6c6441da1de95ad4cd2cb34743e"
+    },
+    {
+      "date": "2027-09-03",
+      "playerId": "marcus-smart",
+      "seed": "daily-roster-v1",
+      "selectionHash": "00991f033508e31ff440b823fdf0af563a91e30b8921d67007d3157f4c18ce8f"
+    },
+    {
+      "date": "2027-09-04",
+      "playerId": "nic-claxton",
+      "seed": "daily-roster-v1",
+      "selectionHash": "026699d8aa5512f5c87ff63afcad97a313792edb105fe1d0509a9b1c365b41ae"
+    },
+    {
+      "date": "2027-09-05",
+      "playerId": "dorian-finney-smith",
+      "seed": "daily-roster-v1",
+      "selectionHash": "037a6b36290764e4ad2b36b3f158fce8df9de1d45b56731361461863c6297564"
+    },
+    {
+      "date": "2027-09-06",
+      "playerId": "jerami-grant",
+      "seed": "daily-roster-v1",
+      "selectionHash": "007b749d065713848c8bce7ae1bf87c0677c122be01d68fab73375a0875cae1f"
+    },
+    {
+      "date": "2027-09-07",
+      "playerId": "shai-gilgeous-alexander",
+      "seed": "daily-roster-v1",
+      "selectionHash": "022f7a0b79d7f5ff1a9665b3442a1d2077ba4b1c70dea64969612e27ca438c28"
+    },
+    {
+      "date": "2027-09-08",
+      "playerId": "p-j-washington",
+      "seed": "daily-roster-v1",
+      "selectionHash": "003f88f7acb389841701feebc2e4029465a5297522a3f7744884fd9ba9657377"
+    },
+    {
+      "date": "2027-09-09",
+      "playerId": "cj-mccollum",
+      "seed": "daily-roster-v1",
+      "selectionHash": "0001cc451c4fe22978ed079dad13ae1e3a3d31005cab8cdca77381e60f3e52d5"
+    },
+    {
+      "date": "2027-09-10",
+      "playerId": "aaron-nesmith",
+      "seed": "daily-roster-v1",
+      "selectionHash": "011fca6b357be6365a90bf3962e54dbf0c9a11d625b6557426f641cc016cd0cd"
+    },
+    {
+      "date": "2027-09-11",
+      "playerId": "trey-murphy-iii",
+      "seed": "daily-roster-v1",
+      "selectionHash": "0205d52fe19287f385e09c88efa55bb5094baee5101b3d2b3ae781a501c2f70c"
+    },
+    {
+      "date": "2027-09-12",
+      "playerId": "dejounte-murray",
+      "seed": "daily-roster-v1",
+      "selectionHash": "0053f02dd0c96855d23df4c36e4b599fcf6c289a41f271c6bbfacd3bdb8e4b0a"
+    },
+    {
+      "date": "2027-09-13",
+      "playerId": "kelly-oubre-jr",
+      "seed": "daily-roster-v1",
+      "selectionHash": "01d0383259e50a951e25b936adf15badcbc21010891efeb9501dd8f0d4b3aa79"
+    },
+    {
+      "date": "2027-09-14",
+      "playerId": "jalen-green",
+      "seed": "daily-roster-v1",
+      "selectionHash": "015deb3e8a83a2f8eb8f8e8c5a951f78df040a253c16d5cb6dcb46a5cfdba2a7"
+    },
+    {
+      "date": "2027-09-15",
+      "playerId": "adem-bona",
+      "seed": "daily-roster-v1",
+      "selectionHash": "0126490838c0f8ecedc084085065e2903d8795d299d18ed6a5eba127c13e5417"
+    },
+    {
+      "date": "2027-09-16",
+      "playerId": "zach-edey",
+      "seed": "daily-roster-v1",
+      "selectionHash": "00118c769cfd9ee5cc0d4a13a277b96461c617f95a4c0743bfe54d3464a29f9d"
+    },
+    {
+      "date": "2027-09-17",
+      "playerId": "kelly-oubre-jr",
+      "seed": "daily-roster-v1",
+      "selectionHash": "02587958b5dff0e6537b67803eaf6bac92870d93f6fd32298724174fd6454e41"
+    },
+    {
+      "date": "2027-09-18",
+      "playerId": "luguentz-dort",
+      "seed": "daily-roster-v1",
+      "selectionHash": "00b73c5ba6d8b877d2c1af058d8ac6c73f8ed7e2f747d6b017244cad1669c0e7"
+    },
+    {
+      "date": "2027-09-19",
+      "playerId": "lebron-james",
+      "seed": "daily-roster-v1",
+      "selectionHash": "00e12797053fa2dfabe558a30ec22c787168c8507dd8924c369cc812fdbec37a"
+    },
+    {
+      "date": "2027-09-20",
+      "playerId": "jabari-smith-jr",
+      "seed": "daily-roster-v1",
+      "selectionHash": "008909fef95fa0f60ac27f288145bba216eb3b792eea93519d77e4b98d034c0a"
+    },
+    {
+      "date": "2027-09-21",
+      "playerId": "austin-reaves",
+      "seed": "daily-roster-v1",
+      "selectionHash": "02bab9b53354a1d316d45841771fe708074229ef8d14aa3fe88d3f892605ef62"
+    },
+    {
+      "date": "2027-09-22",
+      "playerId": "devin-booker",
+      "seed": "daily-roster-v1",
+      "selectionHash": "0087f8e74ef9f804197b04a6758839cb43bc121661b7a491840b8116916acda9"
+    },
+    {
+      "date": "2027-09-23",
+      "playerId": "ryan-dunn",
+      "seed": "daily-roster-v1",
+      "selectionHash": "003822ad611521c32c05eb3e6c976a4aced8989f19d26eaced960304e4164413"
+    },
+    {
+      "date": "2027-09-24",
+      "playerId": "mitchell-robinson",
+      "seed": "daily-roster-v1",
+      "selectionHash": "018173bb9e3870b378a228692debbe32675b5534097c3d4aa50a60ada04d8569"
+    },
+    {
+      "date": "2027-09-25",
+      "playerId": "goga-bitadze",
+      "seed": "daily-roster-v1",
+      "selectionHash": "002028bf4871e6e48e1da920b023e86158898cd7eb127b5f44ccfcf6838c85f8"
+    },
+    {
+      "date": "2027-09-26",
+      "playerId": "luke-kennard",
+      "seed": "daily-roster-v1",
+      "selectionHash": "0063d09cfe73fed19f6ca9a94bb423c490ca4e266c70f03f2cd7b58f19d2fd23"
+    },
+    {
+      "date": "2027-09-27",
+      "playerId": "jay-huff",
+      "seed": "daily-roster-v1",
+      "selectionHash": "010545371243abf1975f87a658c12bac6f178b61c15ba8a416a40c8bf6ead5d1"
+    },
+    {
+      "date": "2027-09-28",
+      "playerId": "gary-trent-jr",
+      "seed": "daily-roster-v1",
+      "selectionHash": "005884ad83bca1f31e6aa1ef3bae36d72e8a92ace74d4f3f7feafe751439734f"
+    },
+    {
+      "date": "2027-09-29",
+      "playerId": "zach-collins",
+      "seed": "daily-roster-v1",
+      "selectionHash": "01312bbabff04178c72ed0d4e2c99617c3690b87710dea2a0e12612b5f60f407"
+    },
+    {
+      "date": "2027-09-30",
+      "playerId": "brice-sensabaugh",
+      "seed": "daily-roster-v1",
+      "selectionHash": "000734052fbc9e0b926f78002bd8734c502642ea79733d8886409a390a488693"
+    },
+    {
+      "date": "2027-10-01",
+      "playerId": "isaac-okoro",
+      "seed": "daily-roster-v1",
+      "selectionHash": "002b90230ca86c36c3bd1cab3635b7c5c5009eb80cc304784d6c1601c2581bf3"
+    },
+    {
+      "date": "2027-10-02",
+      "playerId": "justin-edwards",
+      "seed": "daily-roster-v1",
+      "selectionHash": "008cb144b303133318c6d31581b915ff6bbf99d96198140f231cf01bbf425cec"
+    },
+    {
+      "date": "2027-10-03",
+      "playerId": "john-collins",
+      "seed": "daily-roster-v1",
+      "selectionHash": "0050bb3d41f3966fa65265f4039f65dbd66b95ed20cb32ed82a3a9ff2bc27513"
+    },
+    {
+      "date": "2027-10-04",
+      "playerId": "toumani-camara",
+      "seed": "daily-roster-v1",
+      "selectionHash": "004f1efef971bcefe274ae8d2306e516872f4083dbc86c9164e2b0e72f208db9"
+    },
+    {
+      "date": "2027-10-05",
+      "playerId": "jaylin-williams",
+      "seed": "daily-roster-v1",
+      "selectionHash": "023a1098ed4c15775070440b977aecb8e0b91e131603356a9e6f63860000c3bc"
+    },
+    {
+      "date": "2027-10-06",
+      "playerId": "brandin-podziemski",
+      "seed": "daily-roster-v1",
+      "selectionHash": "023a9db466eca8a270531165fadb9a3be792ec87e876dbd7c5c102973b3d1f3c"
+    },
+    {
+      "date": "2027-10-07",
+      "playerId": "d-angelo-russell",
+      "seed": "daily-roster-v1",
+      "selectionHash": "00120eccecff0d69baa3dc2a16f7f433dc7752c184dd2c5e10762324aa10f7b7"
+    },
+    {
+      "date": "2027-10-08",
+      "playerId": "deandre-ayton",
+      "seed": "daily-roster-v1",
+      "selectionHash": "003f50af1ccbcb69181c3b49969e53a207441e37dc0136ae934f71147f1dfa71"
+    },
+    {
+      "date": "2027-10-09",
+      "playerId": "kyle-filipowski",
+      "seed": "daily-roster-v1",
+      "selectionHash": "00461a666831c487d9eecf09f80a9f030421894f542aa01dff7dfff70e685bcb"
+    },
+    {
+      "date": "2027-10-10",
+      "playerId": "jared-mccain",
+      "seed": "daily-roster-v1",
+      "selectionHash": "026c9c0440406b04fca6b6d5fbe3c5e9ae7349ba83f805b6fecd51c60a741120"
+    },
+    {
+      "date": "2027-10-11",
+      "playerId": "de-andre-hunter",
+      "seed": "daily-roster-v1",
+      "selectionHash": "00ece4ed4fef72be99b71340f62ab339b8441a4711cb6220cd923a7dde9c7c03"
+    },
+    {
+      "date": "2027-10-12",
+      "playerId": "jalen-suggs",
+      "seed": "daily-roster-v1",
+      "selectionHash": "00bee1654c6a07ad8ff3fdacf92a0f44a8fea2e724e31951c706afb0aae9eac5"
+    },
+    {
+      "date": "2027-10-13",
+      "playerId": "jordan-clarkson",
+      "seed": "daily-roster-v1",
+      "selectionHash": "00546d7cfd50c947940cbdd864cae108198db0e096bd0193f97aca5df91bdd7c"
+    },
+    {
+      "date": "2027-10-14",
+      "playerId": "jalen-wilson",
+      "seed": "daily-roster-v1",
+      "selectionHash": "00afbe2424a786f3f0f397af65dc3a8854f2968f5c20e98cdc0d7514fcd240ee"
+    },
+    {
+      "date": "2027-10-15",
+      "playerId": "mitchell-robinson",
+      "seed": "daily-roster-v1",
+      "selectionHash": "00ac2f1b494681dc4fe79d8dc95936e99fe750c3e909b6c2f7b230b1319d284c"
+    },
+    {
+      "date": "2027-10-16",
+      "playerId": "jay-huff",
+      "seed": "daily-roster-v1",
+      "selectionHash": "0119eeee79b8e88bcb98fbab01b300581efda04bb5534906f88ee3ea1172d7be"
+    },
+    {
+      "date": "2027-10-17",
+      "playerId": "myles-turner",
+      "seed": "daily-roster-v1",
+      "selectionHash": "007abbd338c17ff7452a5bf90d8414a2b12946487ff60baa93a8d3d731e4b4f0"
+    },
+    {
+      "date": "2027-10-18",
+      "playerId": "wendell-carter-jr",
+      "seed": "daily-roster-v1",
+      "selectionHash": "030bee51568561eed6387362eb0ad8d726c2e79ae3b64747ea5a06193e5610ce"
+    },
+    {
+      "date": "2027-10-19",
+      "playerId": "patrick-williams",
+      "seed": "daily-roster-v1",
+      "selectionHash": "00c3b65879c943e9c9b1c61326d7f4cb50668215defc2854fe25c99322c50ae0"
+    },
+    {
+      "date": "2027-10-20",
+      "playerId": "brandon-ingram",
+      "seed": "daily-roster-v1",
+      "selectionHash": "02c85b94204e6d193600303d8acc79e4e6a6f4eb8c86436314c363fb8c375de5"
+    },
+    {
+      "date": "2027-10-21",
+      "playerId": "bradley-beal",
+      "seed": "daily-roster-v1",
+      "selectionHash": "02a009e85fb366c713541769f5c200e2af0a04a41714311a7790b678e5ad335c"
+    },
+    {
+      "date": "2027-10-22",
+      "playerId": "quentin-grimes",
+      "seed": "daily-roster-v1",
+      "selectionHash": "0123111aaf17d68a847135039c89374b043168220a78fd62cbc57c6be19cd6c3"
+    },
+    {
+      "date": "2027-10-23",
+      "playerId": "zach-lavine",
+      "seed": "daily-roster-v1",
+      "selectionHash": "011a8641362b54b579158c57280b7094b38aab8aed3ec152d8722d5832b901da"
+    },
+    {
+      "date": "2027-10-24",
+      "playerId": "mark-williams",
+      "seed": "daily-roster-v1",
+      "selectionHash": "007f96478a5c78300882ae567dad4dd43447cc562db711862e231b3349db3800"
     }
   ]
 }

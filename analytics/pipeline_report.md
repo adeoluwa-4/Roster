@@ -1,21 +1,21 @@
 # Daily Roster pipeline report
 
-Generated: 2026-10-25T05:05:29.655217+00:00
+Generated: 2027-01-02T07:23:26.249814+00:00
 
 ## Pipeline health
 
 - Runs recorded: 1
 - Successful runs: 1
-- Latest completed run: 2026-10-25 00:05:27.433298-05:00
+- Latest completed run: 2027-01-01 23:23:23.973130-08:00
 - Source snapshots: 1
 - Source records: 250
-- Latest source capture: 2026-08-14 13:00:00-05:00
+- Latest source capture: 2026-08-14 11:00:00-07:00
 - Mean identity confidence: 1.0
 - Quarantined identity events: 0
 - Current player pool: 250
-- Scheduled puzzles: 90
+- Scheduled puzzles: 365
 - Dataset version: `751eed3d78532443`
-- Latest runtime (seconds): 12.1668
+- Latest runtime (seconds): 15.0626
 - Warehouse schema version: 1
 
 ## Latest successful run
@@ -36,7 +36,7 @@ Generated: 2026-10-25T05:05:29.655217+00:00
 
 | Source | Latest capture | Effective date | Snapshots | Records |
 |---|---|---|---:|---:|
-| stored_daily_roster_fixture | 2026-08-14 13:00:00-05:00 | 2026-08-14 | 1 | 250 |
+| stored_daily_roster_fixture | 2026-08-14 11:00:00-07:00 | 2026-08-14 | 1 | 250 |
 
 ## Identity resolution confidence
 
@@ -136,8 +136,8 @@ Generated: 2026-10-25T05:05:29.655217+00:00
 ## Daily puzzle coverage
 
 - First scheduled date: 2026-10-25
-- Last scheduled date: 2027-01-22
-- Scheduled dates: 90
-- Distinct featured players: 76
+- Last scheduled date: 2027-10-24
+- Scheduled dates: 365
+- Distinct featured players: 195
 
 This report is generated from DuckDB only after dbt tests and the application test suite pass.
