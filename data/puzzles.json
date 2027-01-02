@@ -1,5 +1,5 @@
 {
-  "datasetVersion": "751eed3d78532443",
+  "datasetVersion": "cfe71cc4318aa06f",
   "puzzles": [
     {
       "date": "2026-10-25",
@@ -273,9 +273,9 @@
     },
     {
       "date": "2026-12-09",
-      "playerId": "jeremy-sochan",
+      "playerId": "dyson-daniels",
       "seed": "daily-roster-v1",
-      "selectionHash": "02683a4661f825ef83db11284c3fde9e86159580e779d0546e5b6a7ad9fa508d"
+      "selectionHash": "02dfe61388417ae06d4ec337f84e92b69651229d17a7ece2dfc3de60d30602e6"
     },
     {
       "date": "2026-12-10",
@@ -723,9 +723,9 @@
     },
     {
       "date": "2027-02-22",
-      "playerId": "d-angelo-russell",
+      "playerId": "de-aaron-fox",
       "seed": "daily-roster-v1",
-      "selectionHash": "00f728a1972d20e8e41c1f89b514f34cb6589855cbff09f1e1889c4ceebe87d4"
+      "selectionHash": "020f94266620ac276c334e974424675b38ec171f97579b37efd153c79666f0af"
     },
     {
       "date": "2027-02-23",
@@ -1473,9 +1473,9 @@
     },
     {
       "date": "2027-06-27",
-      "playerId": "d-angelo-russell",
+      "playerId": "aj-johnson",
       "seed": "daily-roster-v1",
-      "selectionHash": "01eb7e3441cc5fc820bf451a208f910b18250c753081b0035f6403bd3af47173"
+      "selectionHash": "03621adac0f3487248958bc3c8ece7cd580a72185aa870e8caad82356c279633"
     },
     {
       "date": "2027-06-28",
@@ -1521,9 +1521,9 @@
     },
     {
       "date": "2027-07-05",
-      "playerId": "jeremy-sochan",
+      "playerId": "domantas-sabonis",
       "seed": "daily-roster-v1",
-      "selectionHash": "0095a1ee485b598d0cc2b9da2654820ab6be581db2ae9b2126ae99759bbef871"
+      "selectionHash": "01ca76d59f2cf34c9e5e9e60501d090e3c20c51cf5f232fa57917ff6730cd0ff"
     },
     {
       "date": "2027-07-06",
@@ -2085,9 +2085,9 @@
     },
     {
       "date": "2027-10-07",
-      "playerId": "d-angelo-russell",
+      "playerId": "tyus-jones",
       "seed": "daily-roster-v1",
-      "selectionHash": "00120eccecff0d69baa3dc2a16f7f433dc7752c184dd2c5e10762324aa10f7b7"
+      "selectionHash": "0097cf573242ad68e68f711abee25dffc26cfde13fb1f52c91a82146dbe6b952"
     },
     {
       "date": "2027-10-08",

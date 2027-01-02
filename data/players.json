@@ -268,11 +268,11 @@
     "name": "Anthony Davis",
     "draftYear": 2012,
     "position": "Forward / Center",
-    "conference": "East",
-    "team": "Washington Wizards",
+    "conference": "West",
+    "team": "Golden State Warriors",
     "teams": [
       {
-        "team": "Washington Wizards",
+        "team": "Golden State Warriors",
         "games": 787
       }
     ],
@@ -500,11 +500,11 @@
     "name": "Kawhi Leonard",
     "draftYear": 2011,
     "position": "Forward",
-    "conference": "West",
-    "team": "LA Clippers",
+    "conference": "East",
+    "team": "Toronto Raptors",
     "teams": [
       {
-        "team": "LA Clippers",
+        "team": "Toronto Raptors",
         "games": 733
       }
     ],
@@ -1370,11 +1370,11 @@
     "name": "Kristaps Porzingis",
     "draftYear": 2015,
     "position": "Forward / Center",
-    "conference": "West",
-    "team": "Golden State Warriors",
+    "conference": "East",
+    "team": "Washington Wizards",
     "teams": [
       {
-        "team": "Golden State Warriors",
+        "team": "Washington Wizards",
         "games": 0
       }
     ],
@@ -1486,11 +1486,11 @@
     "name": "Brandon Ingram",
     "draftYear": 2016,
     "position": "Forward",
-    "conference": "East",
-    "team": "Toronto Raptors",
+    "conference": "West",
+    "team": "LA Clippers",
     "teams": [
       {
-        "team": "Toronto Raptors",
+        "team": "LA Clippers",
         "games": 495
       }
     ],
@@ -1777,10 +1777,10 @@
     "draftYear": 2021,
     "position": "Guard",
     "conference": "West",
-    "team": "Phoenix Suns",
+    "team": "New Orleans Pelicans",
     "teams": [
       {
-        "team": "Phoenix Suns",
+        "team": "New Orleans Pelicans",
         "games": 0
       }
     ],
@@ -1835,10 +1835,10 @@
     "draftYear": 2014,
     "position": "Forward",
     "conference": "West",
-    "team": "Denver Nuggets",
+    "team": "LA Clippers",
     "teams": [
       {
-        "team": "Denver Nuggets",
+        "team": "LA Clippers",
         "games": 720
       }
     ],
@@ -2124,11 +2124,11 @@
     "name": "Michael Porter Jr.",
     "draftYear": 2018,
     "position": "Forward",
-    "conference": "East",
-    "team": "Brooklyn Nets",
+    "conference": "West",
+    "team": "New Orleans Pelicans",
     "teams": [
       {
-        "team": "Brooklyn Nets",
+        "team": "New Orleans Pelicans",
         "games": 0
       }
     ],
@@ -2298,11 +2298,11 @@
     "name": "Trey Murphy III",
     "draftYear": 2021,
     "position": "Guard / Forward",
-    "conference": "West",
-    "team": "New Orleans Pelicans",
+    "conference": "East",
+    "team": "Brooklyn Nets",
     "teams": [
       {
-        "team": "New Orleans Pelicans",
+        "team": "Brooklyn Nets",
         "games": 251
       }
     ],
@@ -2560,10 +2560,10 @@
     "draftYear": 2016,
     "position": "Guard",
     "conference": "West",
-    "team": "New Orleans Pelicans",
+    "team": "Phoenix Suns",
     "teams": [
       {
-        "team": "New Orleans Pelicans",
+        "team": "Phoenix Suns",
         "games": 0
       }
     ],
@@ -2617,11 +2617,11 @@
     "name": "Draymond Green",
     "draftYear": 2012,
     "position": "Forward / Center",
-    "conference": "West",
-    "team": "Golden State Warriors",
+    "conference": "East",
+    "team": "Washington Wizards",
     "teams": [
       {
-        "team": "Golden State Warriors",
+        "team": "Washington Wizards",
         "games": 0
       }
     ],
@@ -3284,11 +3284,11 @@
     "name": "Jordan Poole",
     "draftYear": 2019,
     "position": "Guard",
-    "conference": "West",
-    "team": "New Orleans Pelicans",
+    "conference": "East",
+    "team": "Brooklyn Nets",
     "teams": [
       {
-        "team": "New Orleans Pelicans",
+        "team": "Brooklyn Nets",
         "games": 0
       }
     ],
@@ -3488,10 +3488,10 @@
     "draftYear": 2019,
     "position": "Forward / Center",
     "conference": "West",
-    "team": "LA Clippers",
+    "team": "Denver Nuggets",
     "teams": [
       {
-        "team": "LA Clippers",
+        "team": "Denver Nuggets",
         "games": 337
       }
     ],
@@ -3633,10 +3633,10 @@
     "draftYear": 2022,
     "position": "Guard / Forward",
     "conference": "West",
-    "team": "LA Clippers",
+    "team": "New Orleans Pelicans",
     "teams": [
       {
-        "team": "LA Clippers",
+        "team": "New Orleans Pelicans",
         "games": 0
       }
     ],
@@ -3864,11 +3864,11 @@
     "name": "Klay Thompson",
     "draftYear": 2011,
     "position": "Guard / Forward",
-    "conference": "West",
-    "team": "Dallas Mavericks",
+    "conference": "East",
+    "team": "Miami Heat",
     "teams": [
       {
-        "team": "Dallas Mavericks",
+        "team": "Miami Heat",
         "games": 0
       }
     ],
@@ -4263,47 +4263,18 @@
     "rosterSeason": "2026-27"
   },
   {
-    "id": "d-angelo-russell",
+    "id": "dennis-schroder",
     "rank": 148,
     "allTimeRank": null,
     "currentRank": 148,
-    "name": "D'Angelo Russell",
-    "draftYear": 2015,
-    "position": "Guard",
-    "conference": "West",
-    "team": "Memphis Grizzlies",
-    "teams": [
-      {
-        "team": "Memphis Grizzlies",
-        "games": 0
-      }
-    ],
-    "nationality": "USA",
-    "continent": "North America",
-    "height": 75,
-    "weight": 193,
-    "games": 0,
-    "winShares": 0.0,
-    "currentWinShares": null,
-    "nbaId": 1626156,
-    "espnId": 3136776,
-    "twoKRating": 78,
-    "active": true,
-    "rosterSeason": "2026-27"
-  },
-  {
-    "id": "dennis-schroder",
-    "rank": 149,
-    "allTimeRank": null,
-    "currentRank": 149,
     "name": "Dennis Schroder",
     "draftYear": 2013,
     "position": "Guard",
     "conference": "East",
-    "team": "Cleveland Cavaliers",
+    "team": "Charlotte Hornets",
     "teams": [
       {
-        "team": "Cleveland Cavaliers",
+        "team": "Charlotte Hornets",
         "games": 0
       }
     ],
@@ -4322,9 +4293,9 @@
   },
   {
     "id": "donte-divincenzo",
-    "rank": 150,
+    "rank": 149,
     "allTimeRank": null,
-    "currentRank": 150,
+    "currentRank": 149,
     "name": "Donte DiVincenzo",
     "draftYear": 2018,
     "position": "Guard",
@@ -4351,9 +4322,9 @@
   },
   {
     "id": "dylan-harper",
-    "rank": 151,
+    "rank": 150,
     "allTimeRank": null,
-    "currentRank": 151,
+    "currentRank": 150,
     "name": "Dylan Harper",
     "draftYear": 2025,
     "position": "Guard",
@@ -4380,17 +4351,17 @@
   },
   {
     "id": "gradey-dick",
-    "rank": 152,
+    "rank": 151,
     "allTimeRank": null,
-    "currentRank": 152,
+    "currentRank": 151,
     "name": "Gradey Dick",
     "draftYear": 2023,
     "position": "Guard / Forward",
-    "conference": "East",
-    "team": "Toronto Raptors",
+    "conference": "West",
+    "team": "LA Clippers",
     "teams": [
       {
-        "team": "Toronto Raptors",
+        "team": "LA Clippers",
         "games": 0
       }
     ],
@@ -4409,9 +4380,9 @@
   },
   {
     "id": "harrison-barnes",
-    "rank": 153,
+    "rank": 152,
     "allTimeRank": null,
-    "currentRank": 153,
+    "currentRank": 152,
     "name": "Harrison Barnes",
     "draftYear": 2012,
     "position": "Forward",
@@ -4438,9 +4409,9 @@
   },
   {
     "id": "isaiah-collier",
-    "rank": 154,
+    "rank": 153,
     "allTimeRank": null,
-    "currentRank": 154,
+    "currentRank": 153,
     "name": "Isaiah Collier",
     "draftYear": 2024,
     "position": "Guard",
@@ -4467,9 +4438,9 @@
   },
   {
     "id": "isaiah-joe",
-    "rank": 155,
+    "rank": 154,
     "allTimeRank": null,
-    "currentRank": 155,
+    "currentRank": 154,
     "name": "Isaiah Joe",
     "draftYear": 2020,
     "position": "Guard",
@@ -4496,9 +4467,9 @@
   },
   {
     "id": "jordan-clarkson",
-    "rank": 156,
+    "rank": 155,
     "allTimeRank": null,
-    "currentRank": 156,
+    "currentRank": 155,
     "name": "Jordan Clarkson",
     "draftYear": 2014,
     "position": "Guard / Forward",
@@ -4525,9 +4496,9 @@
   },
   {
     "id": "keldon-johnson",
-    "rank": 157,
+    "rank": 156,
     "allTimeRank": null,
-    "currentRank": 157,
+    "currentRank": 156,
     "name": "Keldon Johnson",
     "draftYear": 2019,
     "position": "Forward",
@@ -4554,9 +4525,9 @@
   },
   {
     "id": "kelly-oubre-jr",
-    "rank": 158,
+    "rank": 157,
     "allTimeRank": null,
-    "currentRank": 158,
+    "currentRank": 157,
     "name": "Kelly Oubre Jr.",
     "draftYear": 2015,
     "position": "Forward",
@@ -4583,9 +4554,9 @@
   },
   {
     "id": "keyonte-george",
-    "rank": 159,
+    "rank": 158,
     "allTimeRank": null,
-    "currentRank": 159,
+    "currentRank": 158,
     "name": "Keyonte George",
     "draftYear": 2023,
     "position": "Guard",
@@ -4612,9 +4583,9 @@
   },
   {
     "id": "kyle-filipowski",
-    "rank": 160,
+    "rank": 159,
     "allTimeRank": null,
-    "currentRank": 160,
+    "currentRank": 159,
     "name": "Kyle Filipowski",
     "draftYear": 2024,
     "position": "Forward / Center",
@@ -4641,9 +4612,9 @@
   },
   {
     "id": "marcus-smart",
-    "rank": 161,
+    "rank": 160,
     "allTimeRank": null,
-    "currentRank": 161,
+    "currentRank": 160,
     "name": "Marcus Smart",
     "draftYear": 2014,
     "position": "Guard",
@@ -4670,9 +4641,9 @@
   },
   {
     "id": "mike-conley",
-    "rank": 162,
+    "rank": 161,
     "allTimeRank": null,
-    "currentRank": 162,
+    "currentRank": 161,
     "name": "Mike Conley",
     "draftYear": 2007,
     "position": "Guard",
@@ -4699,9 +4670,9 @@
   },
   {
     "id": "mitchell-robinson",
-    "rank": 163,
+    "rank": 162,
     "allTimeRank": null,
-    "currentRank": 163,
+    "currentRank": 162,
     "name": "Mitchell Robinson",
     "draftYear": 2018,
     "position": "Center",
@@ -4728,9 +4699,9 @@
   },
   {
     "id": "naji-marshall",
-    "rank": 164,
+    "rank": 163,
     "allTimeRank": null,
-    "currentRank": 164,
+    "currentRank": 163,
     "name": "Naji Marshall",
     "draftYear": null,
     "position": "Forward",
@@ -4757,9 +4728,9 @@
   },
   {
     "id": "nickeil-alexander-walker",
-    "rank": 165,
+    "rank": 164,
     "allTimeRank": null,
-    "currentRank": 165,
+    "currentRank": 164,
     "name": "Nickeil Alexander-Walker",
     "draftYear": 2019,
     "position": "Guard / Forward",
@@ -4786,9 +4757,9 @@
   },
   {
     "id": "robert-williams-iii",
-    "rank": 166,
+    "rank": 165,
     "allTimeRank": null,
-    "currentRank": 166,
+    "currentRank": 165,
     "name": "Robert Williams III",
     "draftYear": 2018,
     "position": "Forward / Center",
@@ -4815,9 +4786,9 @@
   },
   {
     "id": "santi-aldama",
-    "rank": 167,
+    "rank": 166,
     "allTimeRank": null,
-    "currentRank": 167,
+    "currentRank": 166,
     "name": "Santi Aldama",
     "draftYear": 2021,
     "position": "Forward",
@@ -4844,9 +4815,9 @@
   },
   {
     "id": "scoot-henderson",
-    "rank": 168,
+    "rank": 167,
     "allTimeRank": null,
-    "currentRank": 168,
+    "currentRank": 167,
     "name": "Scoot Henderson",
     "draftYear": 2023,
     "position": "Guard",
@@ -4873,9 +4844,9 @@
   },
   {
     "id": "wendell-carter-jr",
-    "rank": 169,
+    "rank": 168,
     "allTimeRank": null,
-    "currentRank": 169,
+    "currentRank": 168,
     "name": "Wendell Carter Jr.",
     "draftYear": 2018,
     "position": "Forward / Center",
@@ -4902,9 +4873,9 @@
   },
   {
     "id": "aaron-wiggins",
-    "rank": 170,
+    "rank": 169,
     "allTimeRank": null,
-    "currentRank": 170,
+    "currentRank": 169,
     "name": "Aaron Wiggins",
     "draftYear": 2021,
     "position": "Forward",
@@ -4931,9 +4902,9 @@
   },
   {
     "id": "ace-bailey",
-    "rank": 171,
+    "rank": 170,
     "allTimeRank": null,
-    "currentRank": 171,
+    "currentRank": 170,
     "name": "Ace Bailey",
     "draftYear": 2025,
     "position": "Guard / Forward",
@@ -4960,17 +4931,17 @@
   },
   {
     "id": "buddy-hield",
-    "rank": 172,
+    "rank": 171,
     "allTimeRank": null,
-    "currentRank": 172,
+    "currentRank": 171,
     "name": "Buddy Hield",
     "draftYear": 2016,
     "position": "Guard / Forward",
     "conference": "East",
-    "team": "Atlanta Hawks",
+    "team": "Chicago Bulls",
     "teams": [
       {
-        "team": "Atlanta Hawks",
+        "team": "Chicago Bulls",
         "games": 0
       }
     ],
@@ -4989,9 +4960,9 @@
   },
   {
     "id": "clint-capela",
-    "rank": 173,
+    "rank": 172,
     "allTimeRank": null,
-    "currentRank": 173,
+    "currentRank": 172,
     "name": "Clint Capela",
     "draftYear": 2014,
     "position": "Center",
@@ -5018,9 +4989,9 @@
   },
   {
     "id": "corey-kispert",
-    "rank": 174,
+    "rank": 173,
     "allTimeRank": null,
-    "currentRank": 174,
+    "currentRank": 173,
     "name": "Corey Kispert",
     "draftYear": 2021,
     "position": "Forward",
@@ -5047,9 +5018,9 @@
   },
   {
     "id": "davion-mitchell",
-    "rank": 175,
+    "rank": 174,
     "allTimeRank": null,
-    "currentRank": 175,
+    "currentRank": 174,
     "name": "Davion Mitchell",
     "draftYear": 2021,
     "position": "Guard",
@@ -5076,9 +5047,9 @@
   },
   {
     "id": "donovan-clingan",
-    "rank": 176,
+    "rank": 175,
     "allTimeRank": null,
-    "currentRank": 176,
+    "currentRank": 175,
     "name": "Donovan Clingan",
     "draftYear": 2024,
     "position": "Center",
@@ -5105,17 +5076,17 @@
   },
   {
     "id": "dorian-finney-smith",
-    "rank": 177,
+    "rank": 176,
     "allTimeRank": null,
-    "currentRank": 177,
+    "currentRank": 176,
     "name": "Dorian Finney-Smith",
     "draftYear": null,
     "position": "Forward / Center",
     "conference": "East",
-    "team": "Charlotte Hornets",
+    "team": "Atlanta Hawks",
     "teams": [
       {
-        "team": "Charlotte Hornets",
+        "team": "Atlanta Hawks",
         "games": 0
       }
     ],
@@ -5134,17 +5105,17 @@
   },
   {
     "id": "gary-trent-jr",
-    "rank": 178,
+    "rank": 177,
     "allTimeRank": null,
-    "currentRank": 178,
+    "currentRank": 177,
     "name": "Gary Trent Jr.",
     "draftYear": 2018,
     "position": "Guard / Forward",
-    "conference": "East",
-    "team": "Milwaukee Bucks",
+    "conference": "West",
+    "team": "Portland Trail Blazers",
     "teams": [
       {
-        "team": "Milwaukee Bucks",
+        "team": "Portland Trail Blazers",
         "games": 0
       }
     ],
@@ -5163,9 +5134,9 @@
   },
   {
     "id": "guerschon-yabusele",
-    "rank": 179,
+    "rank": 178,
     "allTimeRank": null,
-    "currentRank": 179,
+    "currentRank": 178,
     "name": "Guerschon Yabusele",
     "draftYear": 2016,
     "position": "Forward / Center",
@@ -5192,9 +5163,9 @@
   },
   {
     "id": "jarred-vanderbilt",
-    "rank": 180,
+    "rank": 179,
     "allTimeRank": null,
-    "currentRank": 180,
+    "currentRank": 179,
     "name": "Jarred Vanderbilt",
     "draftYear": 2018,
     "position": "Forward / Center",
@@ -5220,39 +5191,10 @@
     "rosterSeason": "2026-27"
   },
   {
-    "id": "jeremy-sochan",
-    "rank": 181,
-    "allTimeRank": null,
-    "currentRank": 181,
-    "name": "Jeremy Sochan",
-    "draftYear": 2022,
-    "position": "Forward / Center",
-    "conference": "West",
-    "team": "Portland Trail Blazers",
-    "teams": [
-      {
-        "team": "Portland Trail Blazers",
-        "games": 0
-      }
-    ],
-    "nationality": "England",
-    "continent": "Europe",
-    "height": 80,
-    "weight": 230,
-    "games": 0,
-    "winShares": 0.0,
-    "currentWinShares": null,
-    "nbaId": 1631110,
-    "espnId": 4610139,
-    "twoKRating": 77,
-    "active": true,
-    "rosterSeason": "2026-27"
-  },
-  {
     "id": "jose-alvarado",
-    "rank": 182,
+    "rank": 180,
     "allTimeRank": null,
-    "currentRank": 182,
+    "currentRank": 180,
     "name": "Jose Alvarado",
     "draftYear": null,
     "position": "Guard",
@@ -5279,9 +5221,9 @@
   },
   {
     "id": "jusuf-nurkic",
-    "rank": 183,
+    "rank": 181,
     "allTimeRank": null,
-    "currentRank": 183,
+    "currentRank": 181,
     "name": "Jusuf Nurkic",
     "draftYear": 2014,
     "position": "Center",
@@ -5308,9 +5250,9 @@
   },
   {
     "id": "kyle-kuzma",
-    "rank": 184,
+    "rank": 182,
     "allTimeRank": null,
-    "currentRank": 184,
+    "currentRank": 182,
     "name": "Kyle Kuzma",
     "draftYear": 2017,
     "position": "Forward",
@@ -5337,9 +5279,9 @@
   },
   {
     "id": "kyshawn-george",
-    "rank": 185,
+    "rank": 183,
     "allTimeRank": null,
-    "currentRank": 185,
+    "currentRank": 183,
     "name": "Kyshawn George",
     "draftYear": 2024,
     "position": "Forward",
@@ -5366,17 +5308,17 @@
   },
   {
     "id": "max-strus",
-    "rank": 186,
+    "rank": 184,
     "allTimeRank": null,
-    "currentRank": 186,
+    "currentRank": 184,
     "name": "Max Strus",
     "draftYear": null,
     "position": "Guard / Forward",
-    "conference": "East",
-    "team": "Cleveland Cavaliers",
+    "conference": "West",
+    "team": "LA Clippers",
     "teams": [
       {
-        "team": "Cleveland Cavaliers",
+        "team": "LA Clippers",
         "games": 0
       }
     ],
@@ -5395,17 +5337,17 @@
   },
   {
     "id": "moses-moody",
-    "rank": 187,
+    "rank": 185,
     "allTimeRank": null,
-    "currentRank": 187,
+    "currentRank": 185,
     "name": "Moses Moody",
     "draftYear": 2021,
     "position": "Guard / Forward",
-    "conference": "West",
-    "team": "Golden State Warriors",
+    "conference": "East",
+    "team": "Washington Wizards",
     "teams": [
       {
-        "team": "Golden State Warriors",
+        "team": "Washington Wizards",
         "games": 0
       }
     ],
@@ -5424,9 +5366,9 @@
   },
   {
     "id": "tyus-jones",
-    "rank": 188,
+    "rank": 186,
     "allTimeRank": null,
-    "currentRank": 188,
+    "currentRank": 186,
     "name": "Tyus Jones",
     "draftYear": 2015,
     "position": "Guard",
@@ -5453,9 +5395,9 @@
   },
   {
     "id": "andre-drummond",
-    "rank": 189,
+    "rank": 187,
     "allTimeRank": null,
-    "currentRank": 189,
+    "currentRank": 187,
     "name": "Andre Drummond",
     "draftYear": 2012,
     "position": "Center",
@@ -5482,9 +5424,9 @@
   },
   {
     "id": "ayo-dosunmu",
-    "rank": 190,
+    "rank": 188,
     "allTimeRank": null,
-    "currentRank": 190,
+    "currentRank": 188,
     "name": "Ayo Dosunmu",
     "draftYear": 2021,
     "position": "Guard / Forward",
@@ -5511,17 +5453,17 @@
   },
   {
     "id": "dalton-knecht",
-    "rank": 191,
+    "rank": 189,
     "allTimeRank": null,
-    "currentRank": 191,
+    "currentRank": 189,
     "name": "Dalton Knecht",
     "draftYear": 2024,
     "position": "Guard / Forward",
-    "conference": "West",
-    "team": "Los Angeles Lakers",
+    "conference": "East",
+    "team": "New York Knicks",
     "teams": [
       {
-        "team": "Los Angeles Lakers",
+        "team": "New York Knicks",
         "games": 0
       }
     ],
@@ -5540,17 +5482,17 @@
   },
   {
     "id": "derrick-jones-jr",
-    "rank": 192,
+    "rank": 190,
     "allTimeRank": null,
-    "currentRank": 192,
+    "currentRank": 190,
     "name": "Derrick Jones Jr.",
     "draftYear": null,
     "position": "Forward / Center",
     "conference": "West",
-    "team": "LA Clippers",
+    "team": "Denver Nuggets",
     "teams": [
       {
-        "team": "LA Clippers",
+        "team": "Denver Nuggets",
         "games": 0
       }
     ],
@@ -5569,9 +5511,9 @@
   },
   {
     "id": "duncan-robinson",
-    "rank": 193,
+    "rank": 191,
     "allTimeRank": null,
-    "currentRank": 193,
+    "currentRank": 191,
     "name": "Duncan Robinson",
     "draftYear": null,
     "position": "Guard / Forward",
@@ -5598,9 +5540,9 @@
   },
   {
     "id": "grayson-allen",
-    "rank": 194,
+    "rank": 192,
     "allTimeRank": null,
-    "currentRank": 194,
+    "currentRank": 192,
     "name": "Grayson Allen",
     "draftYear": 2018,
     "position": "Guard / Forward",
@@ -5627,9 +5569,9 @@
   },
   {
     "id": "jaime-jaquez-jr",
-    "rank": 195,
+    "rank": 193,
     "allTimeRank": null,
-    "currentRank": 195,
+    "currentRank": 193,
     "name": "Jaime Jaquez Jr.",
     "draftYear": 2023,
     "position": "Forward",
@@ -5656,9 +5598,9 @@
   },
   {
     "id": "jay-huff",
-    "rank": 196,
+    "rank": 194,
     "allTimeRank": null,
-    "currentRank": 196,
+    "currentRank": 194,
     "name": "Jay Huff",
     "draftYear": null,
     "position": "Center",
@@ -5685,9 +5627,9 @@
   },
   {
     "id": "jaylen-wells",
-    "rank": 197,
+    "rank": 195,
     "allTimeRank": null,
-    "currentRank": 197,
+    "currentRank": 195,
     "name": "Jaylen Wells",
     "draftYear": 2024,
     "position": "Guard / Forward",
@@ -5714,9 +5656,9 @@
   },
   {
     "id": "kenrich-williams",
-    "rank": 198,
+    "rank": 196,
     "allTimeRank": null,
-    "currentRank": 198,
+    "currentRank": 196,
     "name": "Kenrich Williams",
     "draftYear": null,
     "position": "Forward / Center",
@@ -5743,9 +5685,9 @@
   },
   {
     "id": "kentavious-caldwell-pope",
-    "rank": 199,
+    "rank": 197,
     "allTimeRank": null,
-    "currentRank": 199,
+    "currentRank": 197,
     "name": "Kentavious Caldwell-Pope",
     "draftYear": 2013,
     "position": "Guard / Forward",
@@ -5772,9 +5714,9 @@
   },
   {
     "id": "keon-ellis",
-    "rank": 200,
+    "rank": 198,
     "allTimeRank": null,
-    "currentRank": 200,
+    "currentRank": 198,
     "name": "Keon Ellis",
     "draftYear": null,
     "position": "Guard",
@@ -5801,9 +5743,9 @@
   },
   {
     "id": "kevin-huerter",
-    "rank": 201,
+    "rank": 199,
     "allTimeRank": null,
-    "currentRank": 201,
+    "currentRank": 199,
     "name": "Kevin Huerter",
     "draftYear": 2018,
     "position": "Guard / Forward",
@@ -5830,17 +5772,17 @@
   },
   {
     "id": "kevin-porter-jr",
-    "rank": 202,
+    "rank": 200,
     "allTimeRank": null,
-    "currentRank": 202,
+    "currentRank": 200,
     "name": "Kevin Porter Jr.",
     "draftYear": 2019,
     "position": "Guard",
     "conference": "East",
-    "team": "Milwaukee Bucks",
+    "team": "Orlando Magic",
     "teams": [
       {
-        "team": "Milwaukee Bucks",
+        "team": "Orlando Magic",
         "games": 0
       }
     ],
@@ -5859,17 +5801,17 @@
   },
   {
     "id": "kris-dunn",
-    "rank": 203,
+    "rank": 201,
     "allTimeRank": null,
-    "currentRank": 203,
+    "currentRank": 201,
     "name": "Kris Dunn",
     "draftYear": 2016,
     "position": "Guard",
     "conference": "West",
-    "team": "LA Clippers",
+    "team": "Denver Nuggets",
     "teams": [
       {
-        "team": "LA Clippers",
+        "team": "Denver Nuggets",
         "games": 407
       }
     ],
@@ -5888,9 +5830,9 @@
   },
   {
     "id": "luke-kornet",
-    "rank": 204,
+    "rank": 202,
     "allTimeRank": null,
-    "currentRank": 204,
+    "currentRank": 202,
     "name": "Luke Kornet",
     "draftYear": null,
     "position": "Center",
@@ -5917,9 +5859,9 @@
   },
   {
     "id": "miles-mcbride",
-    "rank": 205,
+    "rank": 203,
     "allTimeRank": null,
-    "currentRank": 205,
+    "currentRank": 203,
     "name": "Miles McBride",
     "draftYear": 2021,
     "position": "Guard",
@@ -5946,9 +5888,9 @@
   },
   {
     "id": "sam-hauser",
-    "rank": 206,
+    "rank": 204,
     "allTimeRank": null,
-    "currentRank": 206,
+    "currentRank": 204,
     "name": "Sam Hauser",
     "draftYear": null,
     "position": "Forward",
@@ -5975,9 +5917,9 @@
   },
   {
     "id": "scotty-pippen-jr",
-    "rank": 207,
+    "rank": 205,
     "allTimeRank": null,
-    "currentRank": 207,
+    "currentRank": 205,
     "name": "Scotty Pippen Jr.",
     "draftYear": null,
     "position": "Guard",
@@ -6004,9 +5946,9 @@
   },
   {
     "id": "tre-jones",
-    "rank": 208,
+    "rank": 206,
     "allTimeRank": null,
-    "currentRank": 208,
+    "currentRank": 206,
     "name": "Tre Jones",
     "draftYear": 2020,
     "position": "Guard",
@@ -6033,9 +5975,9 @@
   },
   {
     "id": "vj-edgecombe",
-    "rank": 209,
+    "rank": 207,
     "allTimeRank": null,
-    "currentRank": 209,
+    "currentRank": 207,
     "name": "VJ Edgecombe",
     "draftYear": 2025,
     "position": "Guard",
@@ -6062,9 +6004,9 @@
   },
   {
     "id": "brice-sensabaugh",
-    "rank": 210,
+    "rank": 208,
     "allTimeRank": null,
-    "currentRank": 210,
+    "currentRank": 208,
     "name": "Brice Sensabaugh",
     "draftYear": 2023,
     "position": "Forward",
@@ -6091,17 +6033,17 @@
   },
   {
     "id": "cam-whitmore",
-    "rank": 211,
+    "rank": 209,
     "allTimeRank": null,
-    "currentRank": 211,
+    "currentRank": 209,
     "name": "Cam Whitmore",
     "draftYear": 2023,
     "position": "Guard / Forward",
-    "conference": "East",
-    "team": "Washington Wizards",
+    "conference": "West",
+    "team": "Denver Nuggets",
     "teams": [
       {
-        "team": "Washington Wizards",
+        "team": "Denver Nuggets",
         "games": 0
       }
     ],
@@ -6120,9 +6062,9 @@
   },
   {
     "id": "goga-bitadze",
-    "rank": 212,
+    "rank": 210,
     "allTimeRank": null,
-    "currentRank": 212,
+    "currentRank": 210,
     "name": "Goga Bitadze",
     "draftYear": 2019,
     "position": "Center",
@@ -6149,9 +6091,9 @@
   },
   {
     "id": "jalen-smith",
-    "rank": 213,
+    "rank": 211,
     "allTimeRank": null,
-    "currentRank": 213,
+    "currentRank": 211,
     "name": "Jalen Smith",
     "draftYear": 2020,
     "position": "Forward / Center",
@@ -6178,9 +6120,9 @@
   },
   {
     "id": "jaxson-hayes",
-    "rank": 214,
+    "rank": 212,
     "allTimeRank": null,
-    "currentRank": 214,
+    "currentRank": 212,
     "name": "Jaxson Hayes",
     "draftYear": 2019,
     "position": "Forward / Center",
@@ -6207,9 +6149,9 @@
   },
   {
     "id": "jaylin-williams",
-    "rank": 215,
+    "rank": 213,
     "allTimeRank": null,
-    "currentRank": 215,
+    "currentRank": 213,
     "name": "Jaylin Williams",
     "draftYear": 2022,
     "position": "Center",
@@ -6236,9 +6178,9 @@
   },
   {
     "id": "josh-okogie",
-    "rank": 216,
+    "rank": 214,
     "allTimeRank": null,
-    "currentRank": 216,
+    "currentRank": 214,
     "name": "Josh Okogie",
     "draftYear": 2018,
     "position": "Guard / Forward",
@@ -6265,9 +6207,9 @@
   },
   {
     "id": "justin-edwards",
-    "rank": 217,
+    "rank": 215,
     "allTimeRank": null,
-    "currentRank": 217,
+    "currentRank": 215,
     "name": "Justin Edwards",
     "draftYear": null,
     "position": "Forward",
@@ -6294,9 +6236,9 @@
   },
   {
     "id": "karlo-matkovic",
-    "rank": 218,
+    "rank": 216,
     "allTimeRank": null,
-    "currentRank": 218,
+    "currentRank": 216,
     "name": "Karlo Matkovic",
     "draftYear": 2022,
     "position": "Forward / Center",
@@ -6323,9 +6265,9 @@
   },
   {
     "id": "kon-knueppel",
-    "rank": 219,
+    "rank": 217,
     "allTimeRank": null,
-    "currentRank": 219,
+    "currentRank": 217,
     "name": "Kon Knueppel",
     "draftYear": 2025,
     "position": "Guard / Forward",
@@ -6352,9 +6294,9 @@
   },
   {
     "id": "luke-kennard",
-    "rank": 220,
+    "rank": 218,
     "allTimeRank": null,
-    "currentRank": 220,
+    "currentRank": 218,
     "name": "Luke Kennard",
     "draftYear": 2017,
     "position": "Guard",
@@ -6381,9 +6323,9 @@
   },
   {
     "id": "matisse-thybulle",
-    "rank": 221,
+    "rank": 219,
     "allTimeRank": null,
-    "currentRank": 221,
+    "currentRank": 219,
     "name": "Matisse Thybulle",
     "draftYear": 2019,
     "position": "Guard / Forward",
@@ -6410,9 +6352,9 @@
   },
   {
     "id": "max-christie",
-    "rank": 222,
+    "rank": 220,
     "allTimeRank": null,
-    "currentRank": 222,
+    "currentRank": 220,
     "name": "Max Christie",
     "draftYear": 2022,
     "position": "Guard / Forward",
@@ -6439,9 +6381,9 @@
   },
   {
     "id": "moritz-wagner",
-    "rank": 223,
+    "rank": 221,
     "allTimeRank": null,
-    "currentRank": 223,
+    "currentRank": 221,
     "name": "Moritz Wagner",
     "draftYear": 2018,
     "position": "Forward / Center",
@@ -6468,9 +6410,9 @@
   },
   {
     "id": "nikola-jovic",
-    "rank": 224,
+    "rank": 222,
     "allTimeRank": null,
-    "currentRank": 224,
+    "currentRank": 222,
     "name": "Nikola Jovic",
     "draftYear": 2022,
     "position": "Forward / Center",
@@ -6497,9 +6439,9 @@
   },
   {
     "id": "patrick-williams",
-    "rank": 225,
+    "rank": 223,
     "allTimeRank": null,
-    "currentRank": 225,
+    "currentRank": 223,
     "name": "Patrick Williams",
     "draftYear": 2020,
     "position": "Forward",
@@ -6526,17 +6468,17 @@
   },
   {
     "id": "peyton-watson",
-    "rank": 226,
+    "rank": 224,
     "allTimeRank": null,
-    "currentRank": 226,
+    "currentRank": 224,
     "name": "Peyton Watson",
     "draftYear": 2022,
     "position": "Forward",
-    "conference": "West",
-    "team": "Denver Nuggets",
+    "conference": "East",
+    "team": "Cleveland Cavaliers",
     "teams": [
       {
-        "team": "Denver Nuggets",
+        "team": "Cleveland Cavaliers",
         "games": 0
       }
     ],
@@ -6555,9 +6497,9 @@
   },
   {
     "id": "royce-o-neale",
-    "rank": 227,
+    "rank": 225,
     "allTimeRank": null,
-    "currentRank": 227,
+    "currentRank": 225,
     "name": "Royce O'Neale",
     "draftYear": null,
     "position": "Forward",
@@ -6584,9 +6526,9 @@
   },
   {
     "id": "ryan-dunn",
-    "rank": 228,
+    "rank": 226,
     "allTimeRank": null,
-    "currentRank": 228,
+    "currentRank": 226,
     "name": "Ryan Dunn",
     "draftYear": 2024,
     "position": "Forward",
@@ -6613,9 +6555,9 @@
   },
   {
     "id": "ryan-rollins",
-    "rank": 229,
+    "rank": 227,
     "allTimeRank": null,
-    "currentRank": 229,
+    "currentRank": 227,
     "name": "Ryan Rollins",
     "draftYear": 2022,
     "position": "Guard",
@@ -6642,9 +6584,9 @@
   },
   {
     "id": "saddiq-bey",
-    "rank": 230,
+    "rank": 228,
     "allTimeRank": null,
-    "currentRank": 230,
+    "currentRank": 228,
     "name": "Saddiq Bey",
     "draftYear": 2020,
     "position": "Forward",
@@ -6671,9 +6613,9 @@
   },
   {
     "id": "sandro-mamukelashvili",
-    "rank": 231,
+    "rank": 229,
     "allTimeRank": null,
-    "currentRank": 231,
+    "currentRank": 229,
     "name": "Sandro Mamukelashvili",
     "draftYear": 2021,
     "position": "Forward / Center",
@@ -6700,9 +6642,9 @@
   },
   {
     "id": "steven-adams",
-    "rank": 232,
+    "rank": 230,
     "allTimeRank": null,
-    "currentRank": 232,
+    "currentRank": 230,
     "name": "Steven Adams",
     "draftYear": 2013,
     "position": "Center",
@@ -6729,9 +6671,9 @@
   },
   {
     "id": "taurean-prince",
-    "rank": 233,
+    "rank": 231,
     "allTimeRank": null,
-    "currentRank": 233,
+    "currentRank": 231,
     "name": "Taurean Prince",
     "draftYear": 2016,
     "position": "Guard / Forward",
@@ -6758,9 +6700,9 @@
   },
   {
     "id": "tre-johnson",
-    "rank": 234,
+    "rank": 232,
     "allTimeRank": null,
-    "currentRank": 234,
+    "currentRank": 232,
     "name": "Tre Johnson",
     "draftYear": 2025,
     "position": "Guard / Forward",
@@ -6787,17 +6729,17 @@
   },
   {
     "id": "tre-mann",
-    "rank": 235,
+    "rank": 233,
     "allTimeRank": null,
-    "currentRank": 235,
+    "currentRank": 233,
     "name": "Tre Mann",
     "draftYear": 2021,
     "position": "Guard",
     "conference": "East",
-    "team": "Charlotte Hornets",
+    "team": "Washington Wizards",
     "teams": [
       {
-        "team": "Charlotte Hornets",
+        "team": "Washington Wizards",
         "games": 0
       }
     ],
@@ -6816,9 +6758,9 @@
   },
   {
     "id": "zach-collins",
-    "rank": 236,
+    "rank": 234,
     "allTimeRank": null,
-    "currentRank": 236,
+    "currentRank": 234,
     "name": "Zach Collins",
     "draftYear": 2017,
     "position": "Center",
@@ -6845,9 +6787,9 @@
   },
   {
     "id": "ziaire-williams",
-    "rank": 237,
+    "rank": 235,
     "allTimeRank": null,
-    "currentRank": 237,
+    "currentRank": 235,
     "name": "Ziaire Williams",
     "draftYear": 2021,
     "position": "Guard / Forward",
@@ -6874,9 +6816,9 @@
   },
   {
     "id": "adem-bona",
-    "rank": 238,
+    "rank": 236,
     "allTimeRank": null,
-    "currentRank": 238,
+    "currentRank": 236,
     "name": "Adem Bona",
     "draftYear": 2024,
     "position": "Center",
@@ -6903,9 +6845,9 @@
   },
   {
     "id": "aj-green",
-    "rank": 239,
+    "rank": 237,
     "allTimeRank": null,
-    "currentRank": 239,
+    "currentRank": 237,
     "name": "AJ Green",
     "draftYear": null,
     "position": "Guard / Forward",
@@ -6932,17 +6874,17 @@
   },
   {
     "id": "aj-johnson",
-    "rank": 240,
+    "rank": 238,
     "allTimeRank": null,
-    "currentRank": 240,
+    "currentRank": 238,
     "name": "AJ Johnson",
     "draftYear": 2024,
     "position": "Guard / Forward",
     "conference": "West",
-    "team": "Memphis Grizzlies",
+    "team": "New Orleans Pelicans",
     "teams": [
       {
-        "team": "Memphis Grizzlies",
+        "team": "New Orleans Pelicans",
         "games": 0
       }
     ],
@@ -6961,9 +6903,9 @@
   },
   {
     "id": "ben-sheppard",
-    "rank": 241,
+    "rank": 239,
     "allTimeRank": null,
-    "currentRank": 241,
+    "currentRank": 239,
     "name": "Ben Sheppard",
     "draftYear": 2023,
     "position": "Guard / Forward",
@@ -6990,9 +6932,9 @@
   },
   {
     "id": "caleb-martin",
-    "rank": 242,
+    "rank": 240,
     "allTimeRank": null,
-    "currentRank": 242,
+    "currentRank": 240,
     "name": "Caleb Martin",
     "draftYear": null,
     "position": "Forward",
@@ -7019,9 +6961,9 @@
   },
   {
     "id": "dean-wade",
-    "rank": 243,
+    "rank": 241,
     "allTimeRank": null,
-    "currentRank": 243,
+    "currentRank": 241,
     "name": "Dean Wade",
     "draftYear": null,
     "position": "Forward / Center",
@@ -7048,17 +6990,17 @@
   },
   {
     "id": "devin-carter",
-    "rank": 244,
+    "rank": 242,
     "allTimeRank": null,
-    "currentRank": 244,
+    "currentRank": 242,
     "name": "Devin Carter",
     "draftYear": 2024,
     "position": "Guard",
     "conference": "East",
-    "team": "Atlanta Hawks",
+    "team": "Boston Celtics",
     "teams": [
       {
-        "team": "Atlanta Hawks",
+        "team": "Boston Celtics",
         "games": 0
       }
     ],
@@ -7077,9 +7019,9 @@
   },
   {
     "id": "gg-jackson",
-    "rank": 245,
+    "rank": 243,
     "allTimeRank": null,
-    "currentRank": 245,
+    "currentRank": 243,
     "name": "GG Jackson",
     "draftYear": 2023,
     "position": "Forward",
@@ -7106,9 +7048,9 @@
   },
   {
     "id": "isaac-okoro",
-    "rank": 246,
+    "rank": 244,
     "allTimeRank": null,
-    "currentRank": 246,
+    "currentRank": 244,
     "name": "Isaac Okoro",
     "draftYear": 2020,
     "position": "Guard / Forward",
@@ -7135,9 +7077,9 @@
   },
   {
     "id": "isaiah-stewart",
-    "rank": 247,
+    "rank": 245,
     "allTimeRank": null,
-    "currentRank": 247,
+    "currentRank": 245,
     "name": "Isaiah Stewart",
     "draftYear": 2020,
     "position": "Forward / Center",
@@ -7164,9 +7106,9 @@
   },
   {
     "id": "ja-kobe-walter",
-    "rank": 248,
+    "rank": 246,
     "allTimeRank": null,
-    "currentRank": 248,
+    "currentRank": 246,
     "name": "Ja'Kobe Walter",
     "draftYear": 2024,
     "position": "Guard / Forward",
@@ -7193,9 +7135,9 @@
   },
   {
     "id": "jake-laravia",
-    "rank": 249,
+    "rank": 247,
     "allTimeRank": null,
-    "currentRank": 249,
+    "currentRank": 247,
     "name": "Jake LaRavia",
     "draftYear": 2022,
     "position": "Forward",
@@ -7222,9 +7164,9 @@
   },
   {
     "id": "jalen-wilson",
-    "rank": 250,
+    "rank": 248,
     "allTimeRank": null,
-    "currentRank": 250,
+    "currentRank": 248,
     "name": "Jalen Wilson",
     "draftYear": 2023,
     "position": "Forward",

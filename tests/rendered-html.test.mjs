@@ -57,22 +57,23 @@ test("uses six athlete clues, draft years, and victory confetti", async () => {
   await access(new URL("../public/guess-the-athlete-icon.png", import.meta.url));
 });
 
-test("uses the warehouse-generated 250-player fixture", async () => {
+test("uses the warehouse-generated active player pool", async () => {
   const players = JSON.parse(await readFile(new URL("../data/players.json", import.meta.url), "utf8"));
-  assert.equal(players.length, 250);
+  assert.equal(players.length, 248);
   assert.equal(new Set(players.map(player => player.id)).size, players.length);
   assert.deepEqual(players.map(player => player.rank), Array.from({ length: players.length }, (_, index) => index + 1));
   const allTime = players.filter(player => player.allTimeRank !== null);
   const current = players.filter(player => player.currentRank !== null);
   assert.equal(allTime.length, 0);
-  assert.equal(current.length, 250);
-  assert.deepEqual(current.map(player => player.currentRank), Array.from({ length: 250 }, (_, index) => index + 1));
+  assert.equal(current.length, players.length);
+  assert.deepEqual(current.map(player => player.currentRank), Array.from({ length: players.length }, (_, index) => index + 1));
   assert.ok(current.some(player => player.name === "Victor Wembanyama"));
-  assert.equal(players.filter(player => player.active).length, 250);
+  assert.equal(players.filter(player => player.active).length, players.length);
   const expectedPlayerValues = {
     "Nikola Jokic": { rating: 98, team: "Denver Nuggets", position: "Center" },
     "Jayson Tatum": { rating: 94, team: "Boston Celtics", position: "Forward" },
     "LeBron James": { rating: 94, team: "Philadelphia 76ers", position: "Forward" },
+    "Anthony Davis": { rating: 93, team: "Golden State Warriors", position: "Forward / Center" },
   };
   for (const [name, expected] of Object.entries(expectedPlayerValues)) {
     const player = players.find(item => item.name === name);
