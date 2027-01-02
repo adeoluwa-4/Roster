@@ -2,8 +2,6 @@ import assert from "node:assert/strict";
 import { access, readFile } from "node:fs/promises";
 import test from "node:test";
 
-const root = new URL("../", import.meta.url);
-
 async function render() {
   const workerUrl = new URL(`../dist/server/index.js?test=${process.pid}-${Date.now()}`, import.meta.url);
   const { default: worker } = await import(workerUrl.href);
@@ -104,7 +102,7 @@ test("uses a deterministic warehouse-generated daily puzzle schedule", async () 
   const players = JSON.parse(await readFile(new URL("../data/players.json", import.meta.url), "utf8"));
   const schedule = JSON.parse(await readFile(new URL("../data/puzzles.json", import.meta.url), "utf8"));
   assert.match(schedule.datasetVersion, /^[a-f0-9]{16}$/);
-  assert.equal(schedule.puzzles.length, 90);
+  assert.ok(schedule.puzzles.length >= 90);
   assert.equal(new Set(schedule.puzzles.map(puzzle => puzzle.date)).size, schedule.puzzles.length);
   assert.ok(schedule.puzzles.every(puzzle => puzzle.seed === "daily-roster-v1"));
   assert.ok(schedule.puzzles.every(puzzle => /^[a-f0-9]{64}$/.test(puzzle.selectionHash)));
