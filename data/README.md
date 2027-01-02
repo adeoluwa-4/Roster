@@ -35,7 +35,7 @@ python3 -m venv .venv
 npm ci
 .venv/bin/python -m pipeline.daily_roster run \
   --puzzle-start 2026-10-25 \
-  --puzzle-days 90
+  --puzzle-days 365
 ```
 
 For a bounded historical reload, add `--start YYYY-MM-DD` and/or `--end YYYY-MM-DD`. Reprocessing the same snapshot is idempotent: identical content does not create another history version.

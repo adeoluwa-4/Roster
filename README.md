@@ -67,7 +67,7 @@ npm ci
 .venv/bin/python -m unittest tests.test_data_pipeline -v
 .venv/bin/python -m pipeline.daily_roster run \
   --puzzle-start 2026-10-25 \
-  --puzzle-days 90
+  --puzzle-days 365
 ```
 
 The pipeline writes structured JSON logs and records every run, its runtime, dataset version, test results, and record counters in `ops.pipeline_run`. It generates `warehouse/daily_roster.duckdb`, `data/players.json`, `data/puzzles.json`, and `analytics/pipeline_report.md`.
@@ -87,13 +87,13 @@ Snapshots are loaded in effective-date order. To recover a disposable local ware
 
 ## Verified clean-run results
 
-On 2026-10-25, the pipeline was run from a deleted DuckDB database against the committed fixture:
+On 2027-01-01, the pipeline was run from a deleted DuckDB database against the committed fixture:
 
 - 250 records fetched and accepted; 250 stable player identities; 0 unresolved or quarantined records.
 - 14 dbt models built; 40 dbt test nodes defined; the clean orchestration recorded 44 successful dbt test executions (including its targeted puzzle rebuild) and 0 failures; 7 Python data tests passed.
 - 250-player application pool exported with dataset version `751eed3d78532443`.
-- 90 deterministic puzzles generated for 2026-10-25 through 2027-01-22, featuring 76 distinct players.
-- Production game build passed and all 4 rendered-game tests passed; recorded pipeline runtime was 12.1668 seconds on the local verification machine.
+- 365 deterministic puzzles generated for 2026-10-25 through 2027-10-24, featuring 195 distinct players.
+- Production game build passed and all 4 rendered-game tests passed; recorded pipeline runtime was 15.0626 seconds on the local verification machine.
 
 The generated [pipeline report](analytics/pipeline_report.md) is the source of truth for measured run metrics.
 
