@@ -8,7 +8,15 @@ Daily Roster's scheduled pipeline is offline-first. It may ingest only source sn
 |---|---|---|
 | `stored_daily_roster_fixture` | Reproducible local ingestion, tests, dbt models, puzzle generation, and application export | Approved |
 
-The current fixture contains 250 records, is effective 2026-08-14, and is a frozen input. A stored fixture proves the pipeline's behavior; it does not prove that its basketball facts are current. New snapshots require a documented provenance review before they are committed.
+Two snapshots are approved, effective 2026-08-14 and 2027-01-01. Each contains 250 records and is a frozen input. A stored fixture proves the pipeline's behavior; it does not prove that its basketball facts are current. New snapshots require a documented provenance review before they are committed.
+
+### Provenance: 2027-01-01 snapshot
+
+Built by hand from the 2026-08-14 snapshot. Only team, conference, active status, and rank order changed. Ratings and player attributes were carried over.
+
+- Trades were checked against the official NBA.com [offseason](https://www.nba.com/news/2026-offseason-trade-tracker) and [season](https://www.nba.com/news/2026-27-nba-trade-tracker) trade trackers.
+- Signings and waivers were checked against the [Basketball Reference transaction log](https://www.basketball-reference.com/leagues/NBA_2027_transactions.html) and team or press reports.
+- D'Angelo Russell and Jeremy Sochan are marked inactive because neither was on an NBA roster.
 
 ## Not approved for scheduled collection
 

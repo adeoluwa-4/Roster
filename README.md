@@ -4,7 +4,7 @@
 
 Daily Roster is a polished daily NBA guessing game backed by a reproducible DuckDB and dbt Core data platform. Players have 10 guesses and receive six clues: draft year, position, conference, team, nationality, and height. The existing Next.js/vinext product, daily stats, share flow, help dialog, and responsive game experience remain intact.
 
-The warehouse now generates both `data/players.json` and the date-keyed `data/puzzles.json` consumed by the application. The current approved input is one frozen 250-player fixture effective 2026-08-14. The system can track future snapshots historically, but the repository does not yet contain multi-season source coverage or an approved live NBA API.
+The warehouse now generates both `data/players.json` and the date-keyed `data/puzzles.json` consumed by the application. The approved inputs are two frozen 250-player snapshots, effective 2026-08-14 and 2027-01-01. The second records 30 team changes and two players who left the NBA, so 248 players are active in the game. The system can track future snapshots historically, but the repository does not yet contain multi-season source coverage or an approved live NBA API.
 
 ## Architecture
 
@@ -87,20 +87,20 @@ Snapshots are loaded in effective-date order. To recover a disposable local ware
 
 ## Verified clean-run results
 
-On 2027-01-01, the pipeline was run from a deleted DuckDB database against the committed fixture:
+On 2027-01-01, the pipeline was run from a deleted DuckDB database against the committed snapshots:
 
-- 250 records fetched and accepted; 250 stable player identities; 0 unresolved or quarantined records.
+- 500 records fetched and accepted from two snapshots; 250 stable player identities; 0 unresolved or quarantined records.
 - 14 dbt models built; 40 dbt test nodes defined; the clean orchestration recorded 44 successful dbt test executions (including its targeted puzzle rebuild) and 0 failures; 7 Python data tests passed.
-- 250-player application pool exported with dataset version `751eed3d78532443`.
+- 248-player application pool exported with dataset version `cfe71cc4318aa06f`.
 - 365 deterministic puzzles generated for 2026-10-25 through 2027-10-24, featuring 195 distinct players.
-- Production game build passed and all 4 rendered-game tests passed; recorded pipeline runtime was 15.0626 seconds on the local verification machine.
+- Production game build passed and all 4 rendered-game tests passed; recorded pipeline runtime was 18.5215 seconds on the local verification machine.
 
 The generated [pipeline report](analytics/pipeline_report.md) is the source of truth for measured run metrics.
 
 ## Known limitations
 
-- Only one approved snapshot is committed, so the SCD machinery is tested but the repository does not yet demonstrate multi-season NBA history.
-- The fixture's 2026-08-14 effective date means its teams, ratings, and active flags should not be presented as live facts.
+- Two approved snapshots from the same season are committed, so the repository does not yet demonstrate multi-season NBA history.
+- Teams are current as of 2027-01-01. Ratings and player stats still come from the 2026-08-14 snapshot and should not be presented as live facts.
 - No external basketball provider is scheduled until its API terms, storage rights, and redistribution rights are verified.
 - The DuckDB file is a rebuildable local artifact and is intentionally not committed or queried by the public game at request time.
 - The current npm dependency tree reports audit findings that should be reviewed separately before a dependency upgrade; the verified build itself passes.

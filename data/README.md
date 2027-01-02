@@ -4,12 +4,12 @@ This directory contains the reviewed raw input and the generated JSON consumed b
 
 ## Files
 
-- `source_snapshots/stored_daily_roster_2026-08-14.json` is the immutable, schema-versioned raw fixture currently approved for pipeline runs.
+- `source_snapshots/` holds the immutable, schema-versioned raw snapshots approved for pipeline runs: `stored_daily_roster_2026-08-14.json` and `stored_daily_roster_2027-01-01.json`.
 - `players.json` is exported from `mart_current_player_pool` after dbt tests pass.
 - `puzzles.json` is exported from `fact_daily_puzzle`; each date is selected deterministically from the eligible player mart.
 - `SOURCE_POLICY.md` documents approved and prohibited source use.
 
-The current input has 250 player records. Its 2026-08-14 effective date is source freshness metadata, not a claim that the roster is current today.
+Each snapshot has 250 player records. The latest is effective 2027-01-01, with 248 active players. That date is source freshness metadata, not a claim that the roster is current today.
 
 ## Lineage
 
