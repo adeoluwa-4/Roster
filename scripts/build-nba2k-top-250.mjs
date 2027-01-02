@@ -58,11 +58,6 @@ const normalize = (value) => {
 
 const slug = (value) => value.normalize("NFD").replace(/[\u0300-\u036f]/g, "").toLowerCase().replace(/[^a-z0-9]+/g, "-").replace(/(^-|-$)/g, "");
 const position = (value) => [...new Set(value.split("|").map((item) => ({ PG: "Guard", SG: "Guard", SF: "Forward", PF: "Forward", C: "Center" })[item.trim()] ?? item.trim()).filter(Boolean))].join(" / ");
-const height = (value) => {
-  const match = value.match(/(\d+)'(\d+)/);
-  if (!match) throw new Error(`Invalid NBA 2K height: ${value}`);
-  return Number(match[1]) * 12 + Number(match[2]);
-};
 const draftYear = (value) => {
   const match = value?.match(/^(\d{4})/);
   return match ? Number(match[1]) : null;
